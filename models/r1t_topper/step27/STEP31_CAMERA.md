@@ -119,12 +119,12 @@ rear rows of the bed again — tape-measure the lens at Step 22 and re-run the c
   with cab keep-out, shell, pane and the `00_REFERENCE` bed-camera sight fan (nominal lens → bed
   floor x 100…1350). DWG-27-020 notes carry the tab and the p.108 rule. The STEP/STL outputs are
   regenerated from these sources (`out/PROVENANCE.json`).
-* Mass: −0.21 kg carbon (789,236 mm³ removed), +0.20 kg PC (163,733 mm³ added): net ≈ 0.
+* Mass (rev 2, check `carbon_removed_and_pc_added_recorded` in `out/checks_step31_camera.json`): −0.23 kg carbon (863,870.6 mm³ removed), +180,456.3 mm³ PC added (≈ +0.22 kg at the BOM's PC density); net ≈ 0. Rev 1 figures (789,236 / 163,733 mm³) are superseded.
 
 ## 5. Checks
 
 `python step27/cad/checks_step31_camera.py` → `out/checks_step31_camera.json`
-(15 PASS / 0 FAIL / 1 OPEN at this pin). The full Step 27 suite and provenance check are re-run on
+(15 PASS / 0 FAIL / 1 OPEN at this pin). The rev 2 work lands in commits 9b3b9abd6 and later; the earlier deploy pin f7f5ba6c58 is rev 1 (12 PASS / 0 FAIL / 1 OPEN, rear view 6 / 21) and is superseded. Since rev 2b the sources use `tuple(Vector)` instead of `Vector.to_tuple()`, so the checks run unshimmed on build123d 0.11.1 and on releases that dropped `to_tuple`. The full Step 27 suite and provenance check are re-run on
 the regenerated package (counts in the commit message / step evidence).
 
 ## 6. Open items and boundaries (nothing here is claimed)
