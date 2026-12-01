@@ -1,6 +1,6 @@
 """S13: photoreal Cycles views of the CAD topper on the traced R1T (one move: switch to Cycles).
 
-Default kit (L0 WINDOW, L1 CAGE, R0 WINDOW, R1 TOOLBOX). Scores are image statistics, so a black
+Default kit (L0/L1/R0/R1 all WINDOW since Step 51; no toolbox). Scores are image statistics, so a black
 or blown frame cannot pass silently, plus the in-scene roof step (continuity with the cab roof).
 """
 import os

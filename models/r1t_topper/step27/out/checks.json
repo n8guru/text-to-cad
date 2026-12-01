@@ -93,7 +93,7 @@
     {
       "name": "fabricated_parts_are_single_solids",
       "state": "PASS",
-      "detail": "102 distinct parts checked"
+      "detail": "100 distinct parts checked"
     },
     {
       "name": "socket_identity_4x",
@@ -188,12 +188,12 @@
     {
       "name": "latch_ultimate_sanity",
       "state": "PASS",
-      "detail": "207 N/latch service (18 kg TOOLBOX module); Southco average ultimate 10675 N is a FAILURE load (Southco glossary) - sanity only"
+      "detail": "140 N/latch service (9 kg WINDOW/CAGE module); Southco average ultimate 10675 N is a FAILURE load (Southco glossary) - sanity only"
     },
     {
       "name": "latch_sustained_rating",
       "state": "OPEN",
-      "detail": "207 N/latch is under the 222 N 'max dynamic working load', but Southco defines neither 'dynamic' nor a sustained rating"
+      "detail": "140 N/latch is under the 222 N 'max dynamic working load', but Southco defines neither 'dynamic' nor a sustained rating"
     },
     {
       "name": "closing_sequence_pins_then_latch_then_seal",
@@ -428,7 +428,7 @@
     {
       "name": "plf_drive_link_and_lock_interlock",
       "state": "OPEN",
-      "detail": "the link between the paddle cam and the hook slider (modelled only as the cam law in out/kinematics.json port_latch.cam_law_deg_to_retract_mm) and the lock-cam-to-paddle keeper interlock are NOT drawn; hook force, over-centre preload and detent force are not computed. Needed from the clamp: the 2B2 pad at 33 % reacts up to 2822 N per station (0.255 m^2, upper CFD x 1.3) before the seat flange bottoms on the cap, against 216 N of dead weight per station. Step 30a justification: the link geometry and the hook/detent forces are set by the port pin position and bridge stiffness, which are themselves PROVISIONAL (plf_port_internals_P-CAL-01b); drawing a link now would fix lengths to unmeasured numbers. CLOSES WHEN: P-CAL-01b measures the reference crossbar foot/port, then the next CAD step draws the cam->slider link and lock keeper, sweeps them, and computes hook preload and detent force"
+      "detail": "the link between the paddle cam and the hook slider (modelled only as the cam law in out/kinematics.json port_latch.cam_law_deg_to_retract_mm) and the lock-cam-to-paddle keeper interlock are NOT drawn; hook force, over-centre preload and detent force are not computed. Needed from the clamp: the 2B2 pad at 33 % reacts up to 2822 N per station (0.255 m^2, upper CFD x 1.3) before the seat flange bottoms on the cap, against 212 N of dead weight per station. Step 30a justification: the link geometry and the hook/detent forces are set by the port pin position and bridge stiffness, which are themselves PROVISIONAL (plf_port_internals_P-CAL-01b); drawing a link now would fix lengths to unmeasured numbers. CLOSES WHEN: P-CAL-01b measures the reference crossbar foot/port, then the next CAD step draws the cam->slider link and lock keeper, sweeps them, and computes hook preload and detent force"
     },
     {
       "name": "bed_port_positions_P-CAL-02",
@@ -438,12 +438,12 @@
     {
       "name": "port_loads_within_rivian_rating",
       "state": "PASS",
-      "detail": "topper 88.28 kg, CG [699.7, 0.7, 206.3] mm; worst limit case LC1 vertical bump: 697 N per port <= 2500 N (Upfit p.59)"
+      "detail": "topper 86.38 kg, CG [694.6, -2.3, 207.3] mm; worst limit case LC1 vertical bump: 691 N per port <= 2500 N (Upfit p.59)"
     },
     {
       "name": "port_crash_pulse_vs_rating",
-      "state": "OPEN",
-      "detail": "LC6 forward crash pulse: 2518 N per port vs 2500 N - information only (no regulation covers a cap; Rivian rates the port, not a crash case)"
+      "state": "PASS",
+      "detail": "LC6 forward crash pulse: 2468 N per port vs 2500 N - information only (no regulation covers a cap; Rivian rates the port, not a crash case)"
     },
     {
       "name": "plf_hook_and_screws_within_allowable_at_port_rating",
@@ -453,7 +453,7 @@
     {
       "name": "mass_within_rivian_4_port_benchmark",
       "state": "PASS",
-      "detail": "88.28 kg on 4 bed ports vs Rivian's own 113 kg dynamic allowance for a crossbar pair on 4 roof ports; arithmetic headroom 25 kg is NOT a topper payload rating: different interface, load case and unvalidated custom jaws"
+      "detail": "86.38 kg on 4 bed ports vs Rivian's own 113 kg dynamic allowance for a crossbar pair on 4 roof ports; arithmetic headroom 27 kg is NOT a topper payload rating: different interface, load case and unvalidated custom jaws"
     },
     {
       "name": "plf_kinematics_exported",
@@ -463,7 +463,7 @@
     {
       "name": "every_joint_found_in_geometry",
       "state": "PASS",
-      "detail": "17 joints, counts from the manifest"
+      "detail": "16 joints, counts from the manifest"
     },
     {
       "name": "joint_counts_match_product_structure",
@@ -473,7 +473,7 @@
     {
       "name": "every_fastener_is_specified",
       "state": "PASS",
-      "detail": "212 fasteners of 14 specs, each with standard/size/material"
+      "detail": "198 fasteners of 13 specs, each with standard/size/material"
     },
     {
       "name": "no_hardcoded_home_paths",
@@ -493,7 +493,7 @@
     {
       "name": "no_interference_closed_assembly",
       "state": "PASS",
-      "detail": "218 parts, 23653 pairs, allow-list 9 designed contacts"
+      "detail": "205 parts, 20910 pairs, allow-list 9 designed contacts"
     },
     {
       "name": "topper_clear_of_r1t_keepouts",
@@ -513,7 +513,7 @@
     {
       "name": "rear_doorway_free_hatch_open",
       "state": "PASS",
-      "detail": "hatch at 95 deg: 218 topper parts vs the 778 x 324 mm doorway (rail-cap plane to aperture top, through the wall): no volume"
+      "detail": "hatch at 95 deg: 205 topper parts vs the 778 x 324 mm doorway (rail-cap plane to aperture top, through the wall): no volume"
     },
     {
       "name": "no_fixed_crossbar_across_rear_opening",
@@ -552,7 +552,7 @@
     "Attachment: Port Latch Foot hook / paddle / lock force, over-centre preload, detent force, port strength beyond Rivian's 2,500 N rating, crash retention, rail/foot bond strength and fatigue - load cases and the hand strength check are stated assumptions, not FEA or test",
     "Attachment: the port internals and the Rivian crossbar foot are NOT published - every PLF dimension at the port is PROVISIONAL until calibration P-CAL-01b (a physical Rivian crossbar + port)"
   ],
-  "pass": 96,
+  "pass": 97,
   "fail": 0,
-  "open": 12
+  "open": 11
 }

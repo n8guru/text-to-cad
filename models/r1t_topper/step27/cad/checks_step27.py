@@ -357,7 +357,7 @@ def _strut_compound(a):
 def check_module_removal_path():
     """Unlatch -> slide out to the safety catch -> lift -> withdraw, against every socket part."""
     sock = [(n, p) for n, p in leaves(SS.socket_assembly("open")) if "BULB_SEAL" not in n]
-    mod = leaves(SS.module_interface(0.0)) + [(p.label, p) for p in SS.payload("TOOLBOX")]
+    mod = leaves(SS.module_interface(0.0)) + [(p.label, p) for p in SS.payload("WINDOW")]
     path = [(0, s) for s in range(0, int(SS.CATCH_TRAVEL), 2)] + \
            [(v, SS.CATCH_TRAVEL - 1) for v in (1, 2, 3, 4, SS.CATCH_DROP + 1)] + \
            [(SS.CATCH_DROP + 1, s) for s in range(int(SS.CATCH_TRAVEL) + 2, 131, 6)]
@@ -386,7 +386,7 @@ def check_module_removal_path():
 # ================================================================ part integrity
 FAB = ("SOCKET_FRAME", "MODULE_PLUG_FRAME", "J_HOOK", "HATCH_SURROUND", "HATCH_LEAF_CARBON",
        "STRIKER_BRACKET", "LEAF_STRIKER_ARM", "LEAF_STRUT_BOSS", "BASE_RAIL", "PLF_BODY", "PLF_PADDLE", "PLF_HOOK_SLIDER", "PLF_SHIM",
-       "GLAZING_RETAINER", "GLAZING_PANE", "WINDOW_PANE", "TOOLBOX_TUB", "TOOLBOX_DOOR",
+       "GLAZING_RETAINER", "GLAZING_PANE", "WINDOW_PANE",
        "SHELL_CARBON", "FRONT_PASS_THROUGH", "ROOF_HARDPOINT", "HATCH_DRAIN_TUBE",
        "COMPRESSION_LIMITER")
 
@@ -497,11 +497,9 @@ def check_latch():
 
 def service_load_per_latch():
     """1.5 g lateral on the heaviest module + 1.5 kPa suction on the aperture, per latch."""
-    tub = [p for p in SS.payload("TOOLBOX") if "TUB" in p.label][0]
-    bb = tub.bounding_box()
-    litres = bb.size.X * bb.size.Y * bb.size.Z / 1e6
-    contents = min(20.0, 0.6 * litres)                  # 0.6 kg/L of tools, capped
-    m = 9.0 + contents
+    # Step 51: no TOOLBOX module any more; the heaviest payload is a WINDOW/CAGE module with no
+    # contents. Keep the old 9 kg module allowance (frame + payload) as the conservative mass.
+    m = 9.0
     W, HH = G.opening_wh()
     total = m * 9.81 * 1.5 + 1500.0 * (W / 1000.0) * (HH / 1000.0)
     return total, total / len(G.LATCH_U), m
@@ -511,7 +509,7 @@ def check_latch_loads():
     total, per, m = service_load_per_latch()
     L = hw.HW["rotary_latch"]["load_definitions"]
     check("latch_ultimate_sanity", L["average_ultimate_load_N"] / per >= 3.0,
-          f"{per:.0f} N/latch service ({m:.0f} kg TOOLBOX module); Southco average ultimate "
+          f"{per:.0f} N/latch service ({m:.0f} kg WINDOW/CAGE module); Southco average ultimate "
           f"{L['average_ultimate_load_N']:.0f} N is a FAILURE load (Southco glossary) - sanity only")
     if per <= L["max_dynamic_working_load_N"]:
         open_item("latch_sustained_rating", f"{per:.0f} N/latch is under the 222 N 'max dynamic "
@@ -1073,7 +1071,8 @@ def check_plf_kinematics_exported():
 def check_fastener_schedule():
     import fasteners as FS
     rows, totals, custom = FS.schedule()
-    zero = [r["id"] for r in rows if r["n"] == 0]
+    optional = {j["id"] for j in FS.joints() if j.get("optional")}   # Step 51: CAGE is optional
+    zero = [r["id"] for r in rows if r["n"] == 0 and r["id"] not in optional]
     check("every_joint_found_in_geometry", not zero,
           f"{len(rows)} joints, counts from the manifest" if not zero else f"no instances: {zero}")
     j = {r["id"]: r["n"] for r in rows}

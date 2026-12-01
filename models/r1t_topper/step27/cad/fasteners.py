@@ -137,10 +137,9 @@ def joints():
          "custom_per": [("POTTED_INSERT_M4_6061", retainer_n)],
          "torque": "1.2 Nm (PC pane: clamp, do not crush)",
          "grip": f"retainer 5 + pane 5 on a 1 mm EPDM glazing gasket; {retainer_n} per window at <= 90 mm"},
-        {"id": "J13", "joint": "CAGE rail -> module plug frame", "count": ("CAGE_RAIL",),
+        {"id": "J13", "joint": "CAGE rail -> module plug frame (optional dog-grate module; not in the Step 51 default kit)",
+         "optional": True, "count": ("CAGE_RAIL",),
          "per": [("SHCS_M6x16_A4", 2)], "torque": "8 Nm, Tef-Gel", "grip": "rail 4 + 12 thread"},
-        {"id": "J14", "joint": "TOOLBOX tub flange -> module plug frame", "count": ("TOOLBOX_TUB",),
-         "per": [("BHCS_M5x10_A4", 10)], "torque": "2 Nm (thermoformed ABS flange)", "grip": "3 + 7"},
         {"id": "J15", "joint": "WINDOW pane -> plug-frame flange", "count": ("WINDOW_PANE",),
          "per": [], "tape": "glazing_tape", "torque": "-", "grip": "3M VHB 5952 perimeter, 12 mm"},
         {"id": "J16", "joint": "Bonded: socket frames, hatch surround, base rails, roof hardpoints, "

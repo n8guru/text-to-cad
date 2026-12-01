@@ -2034,237 +2034,21 @@
     ]
   },
   {
-    "part": "L1_MOD_CAGE_BAR_316",
-    "stl": "L1_MOD_CAGE_BAR_316.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      1117.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_2",
-    "stl": "L1_MOD_CAGE_BAR_316_2.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      1080.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_3",
-    "stl": "L1_MOD_CAGE_BAR_316_3.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      1043.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_4",
-    "stl": "L1_MOD_CAGE_BAR_316_4.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      1006.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_5",
-    "stl": "L1_MOD_CAGE_BAR_316_5.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      969.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_6",
-    "stl": "L1_MOD_CAGE_BAR_316_6.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
+    "part": "L1_MOD_WINDOW_PANE_PC",
+    "stl": "L1_MOD_WINDOW_PANE_PC.stl",
+    "volume_mm3": 408253.8,
+    "mass_kg": 0.49,
+    "material": "5 mm hard-coat polycarbonate",
+    "process": "CNC rout + polish",
+    "finish": "hard coat both faces",
     "manufacturer": null,
     "pn": null,
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
       932.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_7",
-    "stl": "L1_MOD_CAGE_BAR_316_7.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      895.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_8",
-    "stl": "L1_MOD_CAGE_BAR_316_8.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      858.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_9",
-    "stl": "L1_MOD_CAGE_BAR_316_9.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      821.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_10",
-    "stl": "L1_MOD_CAGE_BAR_316_10.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      784.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_BAR_316_11",
-    "stl": "L1_MOD_CAGE_BAR_316_11.stl",
-    "volume_mm3": 14609.7,
-    "mass_kg": 0.117,
-    "material": "316 stainless, Dia 10",
-    "process": "cut + TIG to rails",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      747.0,
-      711.6,
-      204.2
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_RAIL_316",
-    "stl": "L1_MOD_CAGE_RAIL_316.stl",
-    "volume_mm3": 14336.0,
-    "mass_kg": 0.115,
-    "material": "316 stainless 8 x 4 bar",
-    "process": "laser + TIG",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      932.0,
-      723.7,
-      153.1
-    ]
-  },
-  {
-    "part": "L1_MOD_CAGE_RAIL_316_2",
-    "stl": "L1_MOD_CAGE_RAIL_316_2.stl",
-    "volume_mm3": 14336.0,
-    "mass_kg": 0.115,
-    "material": "316 stainless 8 x 4 bar",
-    "process": "laser + TIG",
-    "finish": "electropolish",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      932.0,
-      686.5,
-      250.2
+      716.8,
+      206.2
     ]
   },
   {
@@ -3330,39 +3114,21 @@
     ]
   },
   {
-    "part": "R1_MOD_TOOLBOX_DOOR_CARBON",
-    "stl": "R1_MOD_TOOLBOX_DOOR_CARBON.stl",
-    "volume_mm3": 420020.7,
-    "mass_kg": 0.252,
-    "material": "carbon/PET sandwich 6 mm",
-    "process": "vacuum infusion",
-    "finish": "UV clear",
+    "part": "R1_MOD_WINDOW_PANE_PC",
+    "stl": "R1_MOD_WINDOW_PANE_PC.stl",
+    "volume_mm3": 408253.8,
+    "mass_kg": 0.49,
+    "material": "5 mm hard-coat polycarbonate",
+    "process": "CNC rout + polish",
+    "finish": "hard coat both faces",
     "manufacturer": null,
     "pn": null,
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
       932.0,
-      -721.9,
-      208.1
-    ]
-  },
-  {
-    "part": "R1_MOD_TOOLBOX_TUB_ABS",
-    "stl": "R1_MOD_TOOLBOX_TUB_ABS.stl",
-    "volume_mm3": 1012041.4,
-    "mass_kg": 1.113,
-    "material": "3 mm ABS/PMMA",
-    "process": "thermoform",
-    "finish": "grained black",
-    "manufacturer": null,
-    "pn": null,
-    "status": "CUSTOM",
-    "source_url": null,
-    "centroid_mm": [
-      932.0,
-      -573.3,
-      129.1
+      -716.8,
+      206.2
     ]
   },
   {

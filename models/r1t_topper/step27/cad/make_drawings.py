@@ -11,7 +11,7 @@ control need a controlled drawing, and every one of them gets one here:
   DWG-27-004  striker bracket           DWG-27-010  base rail + OEM control-well cut-outs
   DWG-27-011  hatch leaf (inside-glazed)
   DWG-27-012  Port Latch Foot body              DWG-27-013  PLF paddle + hook slider + shim
-  DWG-27-014..020  glazing/retainer, cage, toolbox, window pane, hardpoint + potted insert,
+  DWG-27-014..020  glazing/retainer, cage (optional), window pane, hardpoint + potted insert,
                    leaf arm + strut boss, front pane
 """
 from __future__ import annotations
@@ -131,7 +131,7 @@ def main():
 
     made.append(sheet(
         "DWG-27-003_module_plug_frame", SS.module_plug_frame(), Plane.XY,
-        "MODULE PLUG FRAME, 6061-T6, 1 PER MODULE (common to WINDOW / CAGE / TOOLBOX)",
+        "MODULE PLUG FRAME, 6061-T6, 1 PER MODULE (common to WINDOW / CAGE)",
         [("flange, offsets / t", f"{G.MF_IN:.0f} .. {G.MF_OUT:.0f} / {G.MODULE_FLANGE_T:.0f}"),
          ("plug tube, offsets / depth", f"-11 .. {-G.PLUG_CLR:.0f} / {G.PLUG_DEPTH:.0f}"),
          ("visible shut line", f"{G.SHUTLINE:.1f}"),
@@ -299,28 +299,17 @@ def main():
     rail = [c for c in cage if "RAIL" in c.label][0]
     made.append(sheet(
         "DWG-27-015_cage_bar_rail", _at_origin(rail), Plane.XY,
-        f"CAGE MODULE: BAR 316 Dia 10 x {len([c for c in cage if 'BAR' in c.label])} + RAIL 316 8 x 4, 2 OFF",
+        f"CAGE MODULE: BAR 316 Dia 10 x {len([c for c in cage if 'BAR' in c.label])} + RAIL 316 8 x 4, 2 PER OPTIONAL CAGE MODULE",
         [("bar envelope", _bb(bar)), ("rail envelope", _bb(rail)),
          ("bar pitch", "equal, ends on the straight run of the R34 plug-tube corners"),
          ("weld", "TIG, ER316L, bars to rails, fixture-welded; flatness of the welded cage 1.0"),
          ("rail fixing", "2 x M6x16 A4 per rail end-tab into the plug frame (J13)"),
          ("finish", "electropolish ASTM B912"), ("general", gen)],
         ["Dog-safe: no exposed weld spatter; all bar ends radiused R2."], scale=0.6))
-    tb = SS.payload("TOOLBOX")
-    door = [c for c in tb if "DOOR" in c.label][0]
-    tub = [c for c in tb if "TUB" in c.label][0]
-    made.append(sheet(
-        "DWG-27-016_toolbox_door_tub", _at_origin(tub), Plane.XY,
-        "TOOLBOX MODULE: DOOR (carbon 6 mm) + TUB (3 mm ABS/PMMA), 1 + 1 OFF", [
-            ("door envelope", _bb(door)), ("door", "carbon/PET 6 mm sandwich, vacuum infusion, UV clear"),
-            ("tub envelope", _bb(tub)), ("tub", "3 mm ABS/PMMA (Kydex-class) thermoform, grained black"),
-            ("tub fixing", "10 x M5x10 BHCS A4 through the flange into the plug frame (J14)"),
-            ("profile tol", "door +/-0.3 to the module flange; tub +/-1.0"), ("general", gen)],
-        ["Door hinge/lock (E3-108-015 keyed, key-alike) is NOT modelled: Step 27 open item."], scale=0.6))
     wp = SS.payload("WINDOW")[0]
     made.append(sheet(
         "DWG-27-017_window_module_pane", _at_origin(wp), Plane.XY,
-        "WINDOW MODULE PANE, 5 mm HARD-COAT PC, FLAT, 2 OFF", [
+        "WINDOW MODULE PANE, 5 mm HARD-COAT PC, FLAT, 4 OFF", [
             ("envelope", _bb(wp)), ("flatness", "1.0 (flat by Nate's direction, decision 1320686)"),
             ("bond", "3M VHB 5952 12 mm perimeter to the plug-frame flange (J15)"),
             ("profile tol", "+/-0.5"), ("general", gen)],

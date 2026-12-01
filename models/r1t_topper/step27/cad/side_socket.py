@@ -331,8 +331,13 @@ def module_interface(open_gap: float = 0.0):
 
 
 # ------------------------------------------------------------------------------ payloads
+PAYLOAD_KINDS = ("WINDOW", "CAGE")
+
+
 def payload(kind: str):
-    """What makes a module a WINDOW, CAGE or TOOLBOX. Everything else is module_interface()."""
+    """What makes a module a WINDOW or CAGE. Everything else is module_interface().
+
+    Step 51: the TOOLBOX variant was removed (Nate 12-01: drop the complicated toolboxes)."""
     if kind == "WINDOW":
         pane = Pos(0, 0, -G.MODULE_FLANGE_T - 5.0) * _plate(AU - G.PLUG_CLR - 5.5,
                                                            AV - G.PLUG_CLR - 5.5, 5.0)
@@ -349,16 +354,6 @@ def payload(kind: str):
             out.append(_lab(Pos(0, v, -21.0) * Box(W - 2 * G.PLUG_CLR - 10.0, 8.0, 4.0,
                                                    align=(CC, CC, CC)), "CAGE_RAIL_316"))
         return out
-    if kind == "TOOLBOX":
-        door = Pos(0, 0, -G.MODULE_FLANGE_T) * _plate(AU + G.MF_IN - 1.0, AV + G.MF_IN - 1.0,
-                                                      G.MODULE_FLANGE_T)
-        tub_v0, tub_v1 = FIN_TOP + HOOK_T + 1.0, LATCH_VP - 40.0
-        tw = W - 2 * (G.PLUG_CLR + 29.0)                  # inside the plunger bosses and the R34 tube corners
-        tub = Pos(0, (tub_v0 + tub_v1) / 2, -G.MODULE_FLANGE_T - 150.0) * Box(
-            tw, tub_v1 - tub_v0, 290.0, align=(CC, CC, CC))
-        tub -= Pos(0, (tub_v0 + tub_v1) / 2, -G.MODULE_FLANGE_T - 150.0 + 2.0) * Box(
-            tw - 6.0, tub_v1 - tub_v0 - 6.0, 290.0, align=(CC, CC, CC))
-        return [_lab(door, "TOOLBOX_DOOR_CARBON"), _lab(tub, "TOOLBOX_TUB_ABS")]
     raise ValueError(kind)
 
 

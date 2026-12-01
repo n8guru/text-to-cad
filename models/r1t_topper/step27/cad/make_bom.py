@@ -180,8 +180,6 @@ CUSTOM = {
     "GLAZING_RETAINER": ("DWG-27-014", "6061", 4.0, 0.8, 1.0, "profile +/-0.3"),
     "CAGE_BAR_316": ("DWG-27-015", "316", 1.1, 0.15, 0.5, "length +/-0.3"),
     "CAGE_RAIL_316": ("DWG-27-015", "316", 1.3, 0.5, 0.5, "welded-cage flatness 1.0"),
-    "TOOLBOX_DOOR_CARBON": ("DWG-27-016", "carbon", 1.6, 4.0, 0.0, "profile 0.3 to the module flange"),
-    "TOOLBOX_TUB_ABS": ("DWG-27-016", "ABS", 1.8, 1.5, 2.0, "profile +/-1.0"),
     "WINDOW_PANE_PC": ("DWG-27-017", "PC", 1.3, 0.5, 0.5, "flatness 1.0; profile +/-0.5"),
     "ROOF_HARDPOINT": ("DWG-27-018", "6061", 1.8, 0.3, 0.5, "top flush 0/-0.3"),
     "LEAF_STRIKER_ARM_6061": ("DWG-27-019", "6061", 3.0, 0.6, 1.0, "position 0.5 to hinge datum"),
@@ -353,7 +351,6 @@ def main():
       "was not in the research request.")
     A("- **hatch exterior release (G8)** — the hatch's release handle, splitter and cables are NOT in "
       "these quantities; they follow the hatch access decision.")
-    A("- **toolbox door lock** — E3-108-015 (key-alike) not modelled, not counted.")
 
     A("\n## 7. Mounting-interface provenance (rev 11) — what the attachment is built on\n")
     A("Operator card 2081357 rejected the rev-10 stud-and-nut interface: the topper must connect to the bed **the same "

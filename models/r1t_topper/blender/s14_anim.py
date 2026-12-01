@@ -1,7 +1,7 @@
 """S14: CAD-driven mechanism animation on the S12 scene (truck + imported CAD topper).
 
 Sequence (24 fps): L1 release (handle pull -> rotors -26.5 deg, pawls lift) -> slide out to the
-safety catch -> lift off the fin -> withdraw -> swap the CAGE payload for the TOOLBOX -> hang on
+safety catch -> lift off the fin -> withdraw -> swap the WINDOW payload for the optional CAGE (Step 51: no toolbox) -> hang on
 the fin -> slide home -> rotors click -> handle returns; then the hatch unlatches, opens to 95 deg
 and closes. Every pivot, axis and travel is read from step27/out/kinematics.json (exported by the
 build123d assembly), and the two gas struts telescope as their CAD body + rod solids.
@@ -70,11 +70,11 @@ def vis(os_, f, on):
 k1 = KIN["sockets"]["L1"]
 n, v = Vector(k1["n"]), Vector(k1["v"])
 mod_objs = objs(lambda s: s.startswith("L1_MOD_"))
-cage = [o for o in mod_objs if "CAGE" in o.name]
+cage = [o for o in mod_objs if "WINDOW_PANE" in o.name]   # default payload (WINDOW since Step 51)
 payload_dir = L.STEP27 / "out" / "parts_payloads"
 m = L.M()
 tool = []
-for f in sorted(payload_dir.glob("*L1_TOOLBOX_*.stl")):     # PAYLOADS_L1__L1_TOOLBOX_...
+for f in sorted(payload_dir.glob("*L1_CAGE_*.stl")):     # PAYLOADS_L1__L1_CAGE_... (optional dog grate)
     o = L.import_stl(f, "L1_MOD_SWAP_" + f.stem, "10_TOPPER_CAD", L.look_for(f.stem, m))
     tool.append(o)
 home = V(k1["origin"])
@@ -235,7 +235,7 @@ if os.environ.get("ANIM_KEYS", "1") == "1":
         scores[f"{tag}_v_mm"] = d.dot(v) / MM
         shown = [o for o in cage + tool if not o.hide_render]
         scores[f"{tag}_cage_parts_shown"] = sum(o in cage for o in shown)
-        scores[f"{tag}_toolbox_parts_shown"] = sum(o in tool for o in shown)
+        scores[f"{tag}_swap_parts_shown"] = sum(o in tool for o in shown)
         if tag in ("released", "lifted", "hung", "locked"):
             home_pose = tag in ("released", "locked")
             bm, bs = world_bvh(moving(home_pose)), world_bvh(static(home_pose))

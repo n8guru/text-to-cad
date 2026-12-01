@@ -137,14 +137,14 @@ def smooth(o, angle=35):
 
 # ------------------------------------------------------------------ CAD import
 LOOK = [
-    ("SHELL_CARBON", "carbon"), ("HATCH_LEAF_CARBON", "carbon"), ("TOOLBOX_DOOR", "carbon"),
+    ("SHELL_CARBON", "carbon"), ("HATCH_LEAF_CARBON", "carbon"),
     ("GLAZING_PANE", "glass"), ("WINDOW_PANE", "glass"), ("FRONT_PASS_THROUGH", "glass"),
     ("fork_bolt", "orange"), ("pawl", "ss"), ("latch_housing", "ss"), ("STRIKER_BOLT", "ss"),
     ("J_HOOK", "ss"), ("CAGE_BAR", "ss"), ("CAGE_RAIL", "ss"), ("BALL_PLUNGER", "ss"),
     ("BUSHING", "rim"), ("LOCATING_PIN", "rim"), ("BULB_SEAL", "epdm"), ("RELEASE_CABLE", "trim"),
     ("SPLITTER", "black"), ("handle_paddle", "orange"), ("handle_pan", "black"),
     ("COMPRESSION_LIMITER", "uhmw"), ("CHMSL", "tail"), ("T_HANDLE", "black"),
-    ("GAS_STRUT", "black"), ("BALL_STUD", "ss"), ("TOOLBOX_TUB", "trim"),
+    ("GAS_STRUT", "black"), ("BALL_STUD", "ss"),
     ("PLF_BODY", "alu_raw"), ("PLF_PADDLE", "alu"), ("PLF_HOOK_SLIDER", "ss"), ("PLF_LOCK", "ss"),
     ("PLF_HINGE_PIN", "ss"), ("PLF_DETENT", "ss"), ("PLF_TUNE_SCREW", "ss"), ("PLF_RAIL_SCREW", "ss"),
     ("PLF_SHIM", "ss"),

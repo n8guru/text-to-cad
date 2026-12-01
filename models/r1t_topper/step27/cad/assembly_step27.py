@@ -66,8 +66,6 @@ MATERIAL = {
                     1.20e-6),
     "CAGE_BAR": ("316 stainless, Dia 10", "cut + TIG to rails", "electropolish", 8.00e-6),
     "CAGE_RAIL": ("316 stainless 8 x 4 bar", "laser + TIG", "electropolish", 8.00e-6),
-    "TOOLBOX_DOOR": ("carbon/PET sandwich 6 mm", "vacuum infusion", "UV clear", 0.60e-6),
-    "TOOLBOX_TUB": ("3 mm ABS/PMMA", "thermoform", "grained black", 1.10e-6),
     "LEAF_STRIKER_ARM": ("6061-T6", "CNC", "black anodise Type II", 2.70e-6),
     "LEAF_STRUT_BOSS": ("6061-T6 bonded boss, M8", "CNC", "black anodise Type II", 2.70e-6),
     "HATCH_DRAIN_TUBE": ("PA12 tube 8 x 5, representation solid", "cut to length", "black", 1.01e-6),
@@ -140,7 +138,9 @@ def _pn_for(label: str):
 
 
 # --------------------------------------------------------------------------------------
-DEFAULT_KIT = {"L0": "WINDOW", "L1": "CAGE", "R0": "WINDOW", "R1": "TOOLBOX"}
+# Step 51 (Nate 12-01): no toolboxes; simple flat windows in every side socket. The toolbox
+# variant is removed from the design; CAGE (dog grate) stays an optional, non-default payload.
+DEFAULT_KIT = {"L0": "WINDOW", "L1": "WINDOW", "R0": "WINDOW", "R1": "WINDOW"}
 
 
 def step27_assembly(hatch_deg: float = 0.0, module_gap: float = 0.0, state: str = "closed",
@@ -185,11 +185,11 @@ def step27_assembly(hatch_deg: float = 0.0, module_gap: float = 0.0, state: str 
 
 
 def payload_set(tag: str = "L1"):
-    """All three payload variants placed at one socket, for the render lane's module swap."""
+    """Both payload variants (WINDOW, CAGE) placed at one socket, for the render lane's module swap."""
     side, i = tag[0], int(tag[1])
     pl = G.socket_plane(side, i)
     kids = []
-    for kind in ("WINDOW", "CAGE", "TOOLBOX"):
+    for kind in SS.PAYLOAD_KINDS:
         for c in SS.payload(kind):
             c2 = pl * c
             c2.label = f"{tag}_{kind}_{c.label}"
