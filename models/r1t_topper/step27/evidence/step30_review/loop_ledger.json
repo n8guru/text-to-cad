@@ -1,0 +1,122 @@
+{
+  "run": "r1t-task167986",
+  "run_dir": "/home/n8/evidence/blender-loop/r1t-task167986",
+  "created": "2026-12-01T18:44:55Z",
+  "intent": "Step 30 independent review: fresh exact-CAD stills of pin 0bb4c681 - tailgate-width straight hatch bottom (orthographic rear), raised-hatch/lowered-gate access, and the provisional C-jaw bridge capture; truck is the inherited drawing-derived proxy",
+  "steps": [
+    {
+      "step": "S0_truck_reference",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S0_truck_reference_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S0_truck_reference_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S0_truck_reference_front.png"
+      },
+      "scores": {
+        "length_m": 5.318399906158447,
+        "width_m": 2.0139999389648438,
+        "roof_no_fin_above_ground_m": 1.8350999984741212,
+        "top_with_fin_above_ground_m": 1.8930000100135804,
+        "rail_above_ground_m": 1.366,
+        "bed_depth_m": 0.4650000333786011,
+        "cab_back_x": -0.15,
+        "wheelbase_m": 3.45,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S1_mount_closed",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S1_mount_closed_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S1_mount_closed_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S1_mount_closed_front.png"
+      },
+      "scores": {
+        "imported_mount_parts": 12,
+        "bridge_reference_count": 1,
+        "bridge_span_mm": 35.00008583068848,
+        "jaw_vertices": 48,
+        "release_state": 0.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S2_mount_released",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S2_mount_released_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S2_mount_released_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S2_mount_released_front.png"
+      },
+      "scores": {
+        "imported_mount_parts": 12,
+        "bridge_reference_count": 1,
+        "bridge_span_mm": 35.00008583068848,
+        "jaw_vertices": 48,
+        "release_state": 1.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S3_topper",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S3_topper_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S3_topper_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S3_topper_front.png"
+      },
+      "scores": {
+        "imported_parts": 220,
+        "roof_step_mm": -8.646875619888306,
+        "cab_gap_mm": 22.39999920129776,
+        "base_gap_max_mm": 4.0000006556510925,
+        "base_gap_min_mm": 4.0000006556510925,
+        "base_samples": 1,
+        "base_pad_expected_mm": 4.0,
+        "base_pad_error_mm": 6.556510924460301e-07,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S4_closed_rear",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S4_closed_rear_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S4_closed_rear_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S4_closed_rear_front.png"
+      },
+      "scores": {
+        "mean_linear_luminance_S4_closed_rear_closed_rear.png": 0.8140292289934571,
+        "mean_linear_luminance_S4_closed_rear_closed_rear3q.png": 0.8536900713281514,
+        "cad_mesh_count": 220,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S5_rear_access",
+      "stills": {
+        "side": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S5_rear_access_side.png",
+        "overhead": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S5_rear_access_overhead.png",
+        "front": "/home/n8/evidence/blender-loop/r1t-task167986/stills/S5_rear_access_front.png"
+      },
+      "scores": {
+        "imported_parts": 220,
+        "lowest_open_leaf_point_mm": 316.82804226875305,
+        "cargo_top_above_rail_mm": 134.99999999999994,
+        "cargo_exit_rays_clear": 10,
+        "cargo_exit_rays_total": 10,
+        "bed_floor_below_rail_mm": 465.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "/home/n8/evidence/blender-loop/r1t-task167986/scene.blend",
+      "arms": []
+    }
+  ],
+  "last_step": "S5_rear_access"
+}

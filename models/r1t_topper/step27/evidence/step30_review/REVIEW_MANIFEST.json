@@ -1,0 +1,79 @@
+{
+ "reviewer_task": 167986,
+ "attempt": 1,
+ "date": "2026-12-01",
+ "subject_pin": "0bb4c68121eb6974c6f739c8db10159f3394a967",
+ "blender_loop_run": "/home/n8/evidence/blender-loop/r1t-task167986 (forge)",
+ "verdict": "NOT ACCEPTED as complete: criterion 1 intent (tailgate face vs bed width) FAIL per cross-model reviewer gpt-6.2-sol; F1 bridge orientation finding",
+ "cross_model_reviewer": "gpt-6.2-sol (subagent 07a3bb41-0b05-4273-8b52-8b2beaa3d2b4)",
+ "sources": {
+  "weistec_gif": {
+   "url": "https://www.weistec.com/mm5/graphics/00000001/2/access-adapter.gif",
+   "sha256": "93adde9b3f4a104763a606b979082e8b9759024416f38895b91fd1e74b1bd495",
+   "fetched": "2026-12-01"
+  },
+  "twraps_images_sha256": [
+   "a83949c8faa0634f58a0ef714a1c530921707cadad177f8b3071582bae6e3611",
+   "66f612f5982711beed91892865047ac368a129bdaa2b896d5c6647b080cebe56",
+   "c80f3a9742efc59497944ec670bdd767da752eac0421cca165df460afb22baf5",
+   "cd87b3b3ea9630d538d7c171aba4cc911bf92c2a4d29ef5d8d3145b658dd3840",
+   "a82a0ad669de18be1f26e324055a03b217505b8496badd4e52cea31d80358046",
+   "d417d81d3a3acbf93c1d7aa94d3d4123196d7c3c8fba847bb95629d04ea243dc"
+  ],
+  "rivian_upfitting_guide_sha256": "847d036f3977764d151689442ea54e4141bf70113b9d8380d46d796c3982552a"
+ },
+ "files": {
+  "CROSS_MODEL_REVIEW.md": {
+   "sha256": "6bede0ccd2b83a19c6f726e2739f891403bbad99f1a9cf48136a3b4851b5e324",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/CROSS_MODEL_REVIEW.md"
+  },
+  "S1_mount_closed_mount_closed_assembled.png": {
+   "sha256": "4609511520248473a0c4ca9ce58bc8eb8562ad00d790c7cddf12c34532336b5f",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S1_mount_closed_mount_closed_assembled.png"
+  },
+  "S1_mount_closed_mount_closed_capture_cutaway.png": {
+   "sha256": "af68b97948b95719db3ce8fe8a269b011be62468962f347c413befcdb1b8ce3f",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S1_mount_closed_mount_closed_capture_cutaway.png"
+  },
+  "S2_mount_released_mount_released_capture_cutaway.png": {
+   "sha256": "9e8971064d35c95ac5d90b118c4066bf141f32d074c9e3c8ab7c08f8ca43d704",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S2_mount_released_mount_released_capture_cutaway.png"
+  },
+  "S3_topper_ctx_rear3q.png": {
+   "sha256": "f9e009779ebac480c712dd230d4cf70dcbdbcd584bb706b1f29ef9ee67c4e9d8",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S3_topper_ctx_rear3q.png"
+  },
+  "S4_closed_rear_closed_rear.png": {
+   "sha256": "14261268383f1f9cf0d1320026c974181851a3bba43e50647853674d8314c23b",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S4_closed_rear_closed_rear.png"
+  },
+  "S4_closed_rear_closed_rear3q.png": {
+   "sha256": "b4fa7d2dc15ae8a85c92adc667b593f053e2e818f1804c119a6c82f5629cacbf",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S4_closed_rear_closed_rear3q.png"
+  },
+  "S5_rear_access_access_rear.png": {
+   "sha256": "dda54373c8fcb8d47851bae6259d14eca65fbff4747592a6eb1eadf333ba9eb2",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S5_rear_access_access_rear.png"
+  },
+  "S5_rear_access_access_rear3q.png": {
+   "sha256": "dd3ff35bcd3a8a341e3137845086f506b849facc4aadf8e8cb9ab9a86b84b57d",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/S5_rear_access_access_rear3q.png"
+  },
+  "loop_ledger.json": {
+   "sha256": "dddc0eda8941c65af021148f9863399e6f32642fac7f1f038ba76830615d605b",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/loop_ledger.json"
+  },
+  "regen_compare.py": {
+   "sha256": "c4a81353b8bbaf2fadb88e700f58ddbe3a15908feafdfe93676f737f9eaabfce",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/regen_compare.py"
+  },
+  "review_checks.json": {
+   "sha256": "e3e9a800550fa5c86e1df755544ba9ca5226c6967ff7cb05d0c6f610b943b883",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/review_checks.json"
+  },
+  "review_checks.py": {
+   "sha256": "c6f87e40705a4f310387aca7b2cbc1ac37eb3611162dd30211fa8bde5446fc8f",
+   "url": "https://raw.githubusercontent.com/n8guru/text-to-cad/agents/forge/r1t-topper-step30/models/r1t_topper/step27/evidence/step30_review/review_checks.py"
+  }
+ }
+}
