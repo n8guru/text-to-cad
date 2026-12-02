@@ -60,8 +60,8 @@ custom,J_HOOK_316,J_HOOK_316,custom,DWG-27-007,8,ea,316 stainless,46.49,371.92,R
 custom,LEAF_STRIKER_ARM_6061,LEAF_STRIKER_ARM_6061,custom,DWG-27-019,2,ea,6061-T6,105.44,210.88,ROM,,,,CNC,position 0.5 to hinge datum
 custom,LEAF_STRUT_BOSS_6061,LEAF_STRUT_BOSS_6061,custom,DWG-27-019,2,ea,"6061-T6 bonded boss, M8",53.25,106.5,ROM,,,,CNC,position 0.5 to hinge datum
 custom,MODULE_PLUG_FRAME_6061,MODULE_PLUG_FRAME_6061,custom,DWG-27-003,4,ea,6061-T6,604.18,2416.72,ROM,,,,CNC,module profile 0.3; pin bores to MISUMI fit
-custom,PLF_BODY_6061,PLF_BODY_6061,custom,DWG-27-012,4,ea,6061-T6,470.28,1881.12,ROM,,,,"5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",seat flange top 4.00 +0/-0.05; slot floor/roof parallel 0.03; hinge bores 5.00 H7 coaxial 0.03; lock bore 19.2 H11
-custom,PLF_HOOK_SLIDER_17_4PH,PLF_HOOK_SLIDER_17_4PH,custom,DWG-27-013,4,ea,"17-4 PH stainless, H1025",88.34,353.36,ROM,,,,wire-EDM from 10 mm plate + grind tooth faces,"tooth top faces ground flat 0.02, pin-bottom datum -18.00 +/-0.05; slider-to-slot fit 0.2"
+custom,PLF_BODY_6061,PLF_BODY_6061,custom,DWG-27-012,4,ea,6061-T6,470.33,1881.32,ROM,,,,"5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",seat flange top 4.00 +0/-0.05; slot floor/roof parallel 0.03; hinge bores 5.00 H7 coaxial 0.03; lock bore 19.2 H11
+custom,PLF_HOOK_SLIDER_17_4PH,PLF_HOOK_SLIDER_17_4PH,custom,DWG-27-013,4,ea,"17-4 PH stainless, H1025",87.12,348.48,ROM,,,,wire-EDM from 10 mm plate + grind tooth faces,"jaw lower-lip faces ground flat 0.02, transverse-bridge-bottom datum -18.00 +/-0.05, throat faces -x; slider-to-slot fit 0.2 along x"
 custom,PLF_PADDLE_6061,PLF_PADDLE_6061,custom,DWG-27-013,4,ea,6061-T6,119.98,479.92,ROM,,,,CNC from 50 x 32 bar,hinge bore 5.2 H8; plate flat 0.1; dimples r 2.3 +/-0.05 at 7.5 from the axis
 custom,PLF_SHIM_316,PLF_SHIM_316,custom,DWG-27-013,8,ea,316 stainless shim stock 1.0 mm,7.4,59.2,ROM,,,,"laser cut, deburr",thickness 1.00 +/-0.02 (kit 0.5 / 1.0)
 custom,ROOF_HARDPOINT,ROOF_HARDPOINT,custom,DWG-27-018,4,ea,"6061-T6 bonded insert, M8",41.23,164.92,ROM,,,,CNC turn,top flush 0/-0.3

@@ -5,7 +5,7 @@
       "name": "continuous_reference_bridge",
       "passed": true,
       "provisional": true,
-      "length_mm": 35.0
+      "length_mm": 8.0
     },
     {
       "name": "body_single_solid",
@@ -128,13 +128,13 @@
     {
       "name": "captured_against_uplift_0",
       "passed": true,
-      "virtual_half_mm_uplift_overlap_mm3": 22.239147371642183,
+      "virtual_half_mm_uplift_overlap_mm3": 22.23914737164216,
       "wraps_above_and_below": true
     },
     {
       "name": "captured_against_uplift_68",
       "passed": true,
-      "virtual_half_mm_uplift_overlap_mm3": 18.441431383000157,
+      "virtual_half_mm_uplift_overlap_mm3": 18.441431383000214,
       "wraps_above_and_below": true
     },
     {

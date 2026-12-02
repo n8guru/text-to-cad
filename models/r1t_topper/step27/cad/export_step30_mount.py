@@ -34,11 +34,12 @@ def main():
             "step": packet.name, "step_sha256": hashlib.sha256(packet.read_bytes()).hexdigest()}
     # Section through the jaw bearing zone, not the gap between the two jaws.
     station = M.station_loc(x, y)
-    section_plane = Plane(origin=station.position + (M.PIN_XS[1], 0, 0),
-                          x_dir=(0, 1, 0), z_dir=(1, 0, 0))
+    # transverse bridge: cut normal to u through one jaw, so the C-section wraps the bridge circle
+    section_plane = Plane(origin=station.position + (0, M.JAW_US[1], 0),
+                          x_dir=(1, 0, 0), z_dir=(0, 1, 0))
     A._svg("SEC-30-001_bridge_capture", M.port_station(x, y) + M.port_reference(x, y)[1],
            section_plane,
-           "STEP30 C-jaw wraps PROVISIONAL bridge; OPEN linkage/preload; design only, mm")
+           "STEP42 C-jaw wraps PROVISIONAL transverse bridge (source-observed axis); OPEN linkage/preload; design only, mm")
     (OUT / "step30_mount_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     print("STEP30_MOUNT_DETAIL_EXPORTED closed/caught/released with source and STL hashes")
 

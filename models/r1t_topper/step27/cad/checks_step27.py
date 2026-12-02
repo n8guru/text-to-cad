@@ -807,7 +807,7 @@ def plf_strength(rating):
     f = S["allowable_fraction_of_yield"]
     F_t = rating / 2.0                                     # per tooth
     b, th = MT["tooth_w"], MT["tooth_z1"] - MT["tooth_z0"]
-    L = MT["pin_u"] - (MT["bar_u1"] - 0.5)                 # root to pin contact
+    L = mounts.JAW_LEVER                                   # web root to bridge contact line
     sig = 6.0 * F_t * L / (b * th ** 2)
     tau = F_t / (b * th)
     a_s = 20.1                                             # M6 tensile stress area
@@ -816,7 +816,9 @@ def plf_strength(rating):
     st = mounts.stack_report()
     le = st["screw_engagement"]
     pull = 0.5 * math.pi * 6.0 * le * S["al6061_T6_shear_MPa"]    # thread strip, 6061 internal thread
-    floor_area = MT["bar_x"] * (MT["bar_u1"] - MT["bar_u0"])
+    # slider on the slot floor, outside the bridge entry channel
+    floor_area = (mounts.JAW_WEB_X1 - (mounts.BRIDGE_X + MT["chan_w"] / 2)) * (
+        (mounts.JAW_US[1] - mounts.JAW_US[0]) + MT["tooth_w"])
     return {"scope": "legacy_lower_lip_screening_only_not_C_jaw_capacity",
             "tooth_bending_MPa": round(sig, 1), "tooth_bending_allow_MPa": f * S["hook_17_4PH_H1025_Rp02_MPa"],
             "tooth_shear_MPa": round(tau, 1), "rail_screw_shear_MPa": round(tau_s, 1),
@@ -891,15 +893,18 @@ def check_mounting():
         sl = loc * mounts.slider_local(ang)
         d = min(min_dist(sl, p) for p in pins)
         clash = max(clash_volume(sl, p) for p in pins)
-        past = G.MT["tooth_tip"] - mounts.cam_retract(ang) - G.MT["pin_u"]      # tooth tip beyond the pin centre
+        past = (mounts.BRIDGE_X - mounts.JAW_TIP_X) - mounts.cam_retract(ang)   # jaw tip beyond the bridge centre
         rows.append((name, ang, d, clash, past))
-    pitch = abs(mounts.PIN_XS[1] - mounts.PIN_XS[0])
+    pitch = abs(mounts.JAW_US[1] - mounts.JAW_US[0])
+    bb = pins[0].bounding_box()
+    transverse = (bb.max.Y - bb.min.Y) > (bb.max.X - bb.min.X)   # bridge spans across the rail
     c, s1, o = rows
     hook_ok = (c[2] < 0.02 and c[3] <= 0.0 and c[4] >= 0.9 and s1[2] < 0.02 and s1[3] <= 0.0 and s1[4] >= 0.4
-               and o[2] >= 1.0 and o[3] <= 0.0 and abs(pitch - 25.0) < 0.01)
+               and o[2] >= 1.0 and o[3] <= 0.0 and abs(pitch - G.MT["jaw_pitch"]) < 0.01 and transverse)
     check("plf_hook_engages_pin_pair", hook_ok,
-          f"2 teeth {pitch:.0f} mm apart under the continuous reference bridge (two jaw bearing zones) (PROVISIONAL pin dia "
-          f"{G.MT['pin_d']:.0f}, u {G.MT['pin_u']:.0f}, z {G.MT['pin_z']:.0f}): closed = tooth top on the pin, tip "
+          f"2 C-jaws {pitch:.0f} mm apart across the rail under the TRANSVERSE reference bridge (two jaw bearing zones; "
+          f"PROVISIONAL dia {G.MT['pin_d']:.0f}, x {G.MT['bridge_x']:.0f}, z {G.MT['pin_z']:.0f}, source-observed axis): "
+          f"closed = lower lip on the bridge, tip "
           f"{c[4]:.2f} mm past the pin centre; stage 1 = {s1[4]:.2f} past; open ({o[1]:.0f} deg) = hooks "
           f"retracted, {o[2]:.2f} mm clear of the pins; no overlap in any state")
     # 4. two detent stations, distinct
@@ -1006,7 +1011,8 @@ def check_mounting():
     open_item("plf_port_internals_P-CAL-01b",
               "Rivian publishes NEITHER the accessory-port internals NOR the crossbar-foot drawing: the port recess "
               f"({G.MT['port_x']:.0f} x {G.MT['port_u']:.0f} x {G.MT['port_depth']:.0f} mm), the continuous reference bridge (two jaw bearing zones) "
-              f"(dia {G.MT['pin_d']:.0f}, pitch {G.MT['pin_pitch']:.0f}, u {G.MT['pin_u']:.0f}, z {G.MT['pin_z']:.0f}), the "
+              f"(transverse, across the recess short axis as seen in the Weistec source; dia {G.MT['pin_d']:.0f}, "
+              f"x {G.MT['bridge_x']:.0f}, z {G.MT['pin_z']:.0f}; jaw pitch {G.MT['jaw_pitch']:.0f} across the rail), the "
               "hook, paddle, lock position and tuning screw are ALL PROVISIONAL (mount.* in params.json). Buy one "
               "Rivian Cargo Crossbars set as the reference article, photograph + measure its foot and a real port, "
               "set the numbers and re-run; do not release a station drawing before that")

@@ -182,8 +182,8 @@
   {
     "part": "PLF_BODY_6061",
     "stl": "PLF_BODY_6061.stl",
-    "volume_mm3": 156647.8,
-    "mass_kg": 0.423,
+    "volume_mm3": 156863.8,
+    "mass_kg": 0.424,
     "material": "6061-T6",
     "process": "5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",
     "finish": "hard anodise Type III clear (seat flange, slot floor, ears ground/masked)",
@@ -218,8 +218,8 @@
   {
     "part": "PLF_HOOK_SLIDER_17_4PH",
     "stl": "PLF_HOOK_SLIDER_17_4PH.stl",
-    "volume_mm3": 4330.0,
-    "mass_kg": 0.034,
+    "volume_mm3": 3220.0,
+    "mass_kg": 0.025,
     "material": "17-4 PH stainless, H1025",
     "process": "wire-EDM from 10 mm plate + grind tooth faces",
     "finish": "passivate ASTM A967",
@@ -228,9 +228,9 @@
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
-      307.0,
-      721.4,
-      -16.9
+      312.9,
+      723.0,
+      -16.2
     ]
   },
   {
@@ -380,8 +380,8 @@
   {
     "part": "PLF_BODY_6061_2",
     "stl": "PLF_BODY_6061_2.stl",
-    "volume_mm3": 156647.8,
-    "mass_kg": 0.423,
+    "volume_mm3": 156863.8,
+    "mass_kg": 0.424,
     "material": "6061-T6",
     "process": "5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",
     "finish": "hard anodise Type III clear (seat flange, slot floor, ears ground/masked)",
@@ -416,8 +416,8 @@
   {
     "part": "PLF_HOOK_SLIDER_17_4PH_2",
     "stl": "PLF_HOOK_SLIDER_17_4PH_2.stl",
-    "volume_mm3": 4330.0,
-    "mass_kg": 0.034,
+    "volume_mm3": 3220.0,
+    "mass_kg": 0.025,
     "material": "17-4 PH stainless, H1025",
     "process": "wire-EDM from 10 mm plate + grind tooth faces",
     "finish": "passivate ASTM A967",
@@ -426,9 +426,9 @@
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
-      307.0,
-      -721.4,
-      -16.9
+      301.1,
+      -723.0,
+      -16.2
     ]
   },
   {
@@ -578,8 +578,8 @@
   {
     "part": "PLF_BODY_6061_3",
     "stl": "PLF_BODY_6061_3.stl",
-    "volume_mm3": 156647.8,
-    "mass_kg": 0.423,
+    "volume_mm3": 156863.8,
+    "mass_kg": 0.424,
     "material": "6061-T6",
     "process": "5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",
     "finish": "hard anodise Type III clear (seat flange, slot floor, ears ground/masked)",
@@ -614,8 +614,8 @@
   {
     "part": "PLF_HOOK_SLIDER_17_4PH_3",
     "stl": "PLF_HOOK_SLIDER_17_4PH_3.stl",
-    "volume_mm3": 4330.0,
-    "mass_kg": 0.034,
+    "volume_mm3": 3220.0,
+    "mass_kg": 0.025,
     "material": "17-4 PH stainless, H1025",
     "process": "wire-EDM from 10 mm plate + grind tooth faces",
     "finish": "passivate ASTM A967",
@@ -624,9 +624,9 @@
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
-      1154.0,
-      707.4,
-      -16.9
+      1159.9,
+      709.0,
+      -16.2
     ]
   },
   {
@@ -776,8 +776,8 @@
   {
     "part": "PLF_BODY_6061_4",
     "stl": "PLF_BODY_6061_4.stl",
-    "volume_mm3": 156647.8,
-    "mass_kg": 0.423,
+    "volume_mm3": 156863.8,
+    "mass_kg": 0.424,
     "material": "6061-T6",
     "process": "5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores",
     "finish": "hard anodise Type III clear (seat flange, slot floor, ears ground/masked)",
@@ -812,8 +812,8 @@
   {
     "part": "PLF_HOOK_SLIDER_17_4PH_4",
     "stl": "PLF_HOOK_SLIDER_17_4PH_4.stl",
-    "volume_mm3": 4330.0,
-    "mass_kg": 0.034,
+    "volume_mm3": 3220.0,
+    "mass_kg": 0.025,
     "material": "17-4 PH stainless, H1025",
     "process": "wire-EDM from 10 mm plate + grind tooth faces",
     "finish": "passivate ASTM A967",
@@ -822,9 +822,9 @@
     "status": "CUSTOM",
     "source_url": null,
     "centroid_mm": [
-      1154.0,
-      -707.4,
-      -16.9
+      1148.1,
+      -709.0,
+      -16.2
     ]
   },
   {

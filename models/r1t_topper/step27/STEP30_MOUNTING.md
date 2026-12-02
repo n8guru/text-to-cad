@@ -21,12 +21,22 @@ pocket roof follows the new upper lips. The nominal material contact path remain
 bridge -> jaw -> slider guide floor -> foot body -> rail screws/shims -> base rail.
 That contact statement is geometric only, not a capacity calculation.
 
-The bridge is drawn along the local rail axis for this provisional design. Neither
-cited source establishes that axis, dimensions, recess mating profile or latch
-internals on Nate's vehicle. The two jaw bearing positions 25 mm apart are retained
-design assumptions, not a vendor dimension. The 8 mm bridge diameter, 35 mm bridge
-length, 70 x 34 x 30 mm port envelope and 6.5 mm slider travel are **PROVISIONAL**.
-Physical calibration can rotate/re-size/reposition this interface later.
+**Step 42 re-orientation (task 168319, 2026-12-02).** The bridge is now drawn
+**transverse**: along local u, across the recess short axis, wall to wall at the
+recess centre (x = 0). The inspected source shows this orientation: Weistec
+`access-adapter.gif` frame 0 (SHA256 below, re-hashed 2026-12-01 by the step-30
+reviewer) shows a bare oval recess elongated along the rail. One central bridge
+spans its short axis, with an opening on each side along the rail. That source
+*shows* the axis. It does not *establish* the axis, or any dimension, recess mating
+profile or latch internals, on Nate's vehicle. The two C-jaws now sit side by side
+across the rail (18 mm pitch). Their throats face -x, and the slider strokes 6.5 mm
+**along the rail (+x)** to release. The body's bridge entry channel is a 12 mm slot
+straight across the stem. The 8 mm bridge diameter, 34 mm bridge span, 70 x 34 x
+30 mm port envelope, jaw pitch and slider travel are **PROVISIONAL**, as are every
+`stem_*`, `chan_*`, `tooth_*`, `jaw_*` and `slider_travel` value in `params.json`.
+The superseded along-rail capture (step 30a, commit `0bb4c681`) stays in git history
+as the alternative. P-CAL-01b (measure a reference foot and a real port) picks the
+orientation before any fabrication.
 
 ## Sources actually inspected
 
@@ -76,12 +86,14 @@ bind the detail views. The bridge is always reference-only.
 
 ## BOM/drawing delta
 
-* Four `PLF_BODY_6061`: revised continuous bridge entry channel and taller slider
-  pocket. Same proposed 6061-T6 CNC process and finish; revise DWG-27-012 accordingly.
-* Four `PLF_HOOK_SLIDER_17_4PH`: C-jaw section replaces flat teeth. Same proposed
+* Four `PLF_BODY_6061`: transverse bridge entry channel (step 42; 12 mm along x, straight
+  across the stem) and taller slider pocket. Same proposed 6061-T6 CNC process and finish; revise DWG-27-012 accordingly.
+* Four `PLF_HOOK_SLIDER_17_4PH`: C-jaw section replaces flat teeth; step 42 turns the jaws to
+  face -x around the transverse bridge, with the stroke along x. Same proposed
   17-4 PH H1025 / wire-EDM plus ground bearing surfaces; revise DWG-27-013.
 * No new purchased hardware or vendor quote. Existing price estimates are not a
-  quote for the revised machining. `SEC-30-001_bridge_capture.svg` and the dedicated
+  quote for the revised machining. `SEC-30-001_bridge_capture.svg` (step 42: cut normal to u through one jaw,
+  showing the C-section around the transverse bridge circle) and the dedicated
   STEP30 mount packet supersede earlier mount-section depictions for this revision.
 
 **Remaining OPEN:** physical port orientation/dimensions and tolerances, paddle-to-

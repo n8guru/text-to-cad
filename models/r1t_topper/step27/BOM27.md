@@ -128,8 +128,8 @@ ROM unit cost = mass x buy-to-fly x stock $/kg + cycle h x shop rate + setup h x
 | LEAF_STRIKER_ARM_6061 | 6061-T6 | CNC | black anodise Type II | DWG-27-019 | position 0.5 to hinge datum | 2 | 0.035 | $105.44 | $210.88 |
 | LEAF_STRUT_BOSS_6061 | 6061-T6 bonded boss, M8 | CNC | black anodise Type II | DWG-27-019 | position 0.5 to hinge datum | 2 | 0.037 | $53.25 | $106.50 |
 | MODULE_PLUG_FRAME_6061 | 6061-T6 | CNC | black anodise Type II | DWG-27-003 | module profile 0.3; pin bores to MISUMI fit | 4 | 2.832 | $604.18 | $2,416.72 |
-| PLF_BODY_6061 | 6061-T6 | 5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores | hard anodise Type III clear (seat flange, slot floor, ears ground/masked) | DWG-27-012 | seat flange top 4.00 +0/-0.05; slot floor/roof parallel 0.03; hinge bores 5.00 H7 coaxial 0.03; lock bore 19.2 H11 | 4 | 0.423 | $470.28 | $1,881.12 |
-| PLF_HOOK_SLIDER_17_4PH | 17-4 PH stainless, H1025 | wire-EDM from 10 mm plate + grind tooth faces | passivate ASTM A967 | DWG-27-013 | tooth top faces ground flat 0.02, pin-bottom datum -18.00 +/-0.05; slider-to-slot fit 0.2 | 4 | 0.034 | $88.34 | $353.36 |
+| PLF_BODY_6061 | 6061-T6 | 5-axis CNC from 85 x 55 x 95 mm bar, 2 setups, stem + slot + bores | hard anodise Type III clear (seat flange, slot floor, ears ground/masked) | DWG-27-012 | seat flange top 4.00 +0/-0.05; slot floor/roof parallel 0.03; hinge bores 5.00 H7 coaxial 0.03; lock bore 19.2 H11 | 4 | 0.424 | $470.33 | $1,881.32 |
+| PLF_HOOK_SLIDER_17_4PH | 17-4 PH stainless, H1025 | wire-EDM from 10 mm plate + grind tooth faces | passivate ASTM A967 | DWG-27-013 | jaw lower-lip faces ground flat 0.02, transverse-bridge-bottom datum -18.00 +/-0.05, throat faces -x; slider-to-slot fit 0.2 along x | 4 | 0.025 | $87.12 | $348.48 |
 | PLF_PADDLE_6061 | 6061-T6 | CNC from 50 x 32 bar | black anodise Type II | DWG-27-013 | hinge bore 5.2 H8; plate flat 0.1; dimples r 2.3 +/-0.05 at 7.5 from the axis | 4 | 0.039 | $119.98 | $479.92 |
 | PLF_SHIM_316 | 316 stainless shim stock 1.0 mm | laser cut, deburr | passivate | DWG-27-013 | thickness 1.00 +/-0.02 (kit 0.5 / 1.0) | 8 | 0.004 | $7.40 | $59.20 |
 | ROOF_HARDPOINT | 6061-T6 bonded insert, M8 | CNC turn | clear anodise | DWG-27-018 | top flush 0/-0.3 | 4 | 0.053 | $41.23 | $164.92 |
@@ -141,7 +141,7 @@ ROM unit cost = mass x buy-to-fly x stock $/kg + cycle h x shop rate + setup h x
 | WINDOW_PANE_PC | 5 mm hard-coat polycarbonate | CNC rout + polish | hard coat both faces | DWG-27-017 | flatness 1.0; profile +/-0.5 | 2 | 0.49 | $93.55 | $187.10 |
 | POTTED_INSERT_M4_6061 | 6061-T6 | CNC turn + knurl | clear anodise Type II | DWG-27-018 | M4-6H; flange flush to inner skin | 28 | 0.003 | $9.35 | $261.80 |
 
-**ROM subtotal, fabricated parts (tooling excluded): $21,478.56**
+**ROM subtotal, fabricated parts (tooling excluded): $21,473.88**
 
 
 ## 5. Roll-up
@@ -150,8 +150,8 @@ ROM unit cost = mass x buy-to-fly x stock $/kg + cycle h x shop rate + setup h x
 |---|---|---|---|
 | Purchased hardware | $1,934.23 | $2,264.26 | 6 |
 | Fasteners + consumables | $427.96 | $430.51 | 4 |
-| Fabricated parts (ROM) | $21,478.56 | — | 0 |
-| **Total (known)** | **$23,840.75** | | **10** |
+| Fabricated parts (ROM) | $21,473.88 | — | 0 |
+| **Total (known)** | **$23,836.07** | | **10** |
 
 The total is a floor, not a price: unpriced lines, composite tooling, freight, tax, finishing lot charges and assembly labour are outside it.
 

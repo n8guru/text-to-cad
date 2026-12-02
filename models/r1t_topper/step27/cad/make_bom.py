@@ -174,7 +174,7 @@ CUSTOM = {
     "PLF_BODY_6061": ("DWG-27-012", "6061", 5.0, 4.0, 3.0,
                       "seat flange top 4.00 +0/-0.05; slot floor/roof parallel 0.03; hinge bores 5.00 H7 coaxial 0.03; lock bore 19.2 H11"),
     "PLF_PADDLE_6061": ("DWG-27-013", "6061", 3.5, 1.0, 1.0, "hinge bore 5.2 H8; plate flat 0.1; dimples r 2.3 +/-0.05 at 7.5 from the axis"),
-    "PLF_HOOK_SLIDER_17_4PH": ("DWG-27-013", "17-4PH", 3.0, 0.8, 1.0, "tooth top faces ground flat 0.02, pin-bottom datum -18.00 +/-0.05; slider-to-slot fit 0.2"),
+    "PLF_HOOK_SLIDER_17_4PH": ("DWG-27-013", "17-4PH", 3.0, 0.8, 1.0, "jaw lower-lip faces ground flat 0.02, transverse-bridge-bottom datum -18.00 +/-0.05, throat faces -x; slider-to-slot fit 0.2 along x"),
     "PLF_SHIM_316": ("DWG-27-013", "316", 1.5, 0.05, 0.3, "thickness 1.00 +/-0.02 (kit 0.5 / 1.0)"),
     "GLAZING_PANE": ("DWG-27-014", "PC", 1.3, 0.5, 0.5, "profile +/-0.5"),
     "GLAZING_RETAINER": ("DWG-27-014", "6061", 4.0, 0.8, 1.0, "profile +/-0.3"),

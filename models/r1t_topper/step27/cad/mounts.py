@@ -6,7 +6,14 @@ lift the paddle, set the foot into the port (click 1: the foot is caught on the 
 pin), push the paddle down (click 2: clamped); a key lock cylinder under the paddle locks it; the
 latch can be tuned. Step30 represents the source-visible bridge as one continuous reference bar
 and wraps it with two C-jaws. This is OUR provisional crossbar-style capture concept, not an OEM
-reverse-engineering claim. Bridge axis, dimensions and 25 mm jaw spacing remain assumptions.
+reverse-engineering claim. Step 42 re-orients the capture to the bridge axis the inspected source
+SHOWS: Weistec access-adapter.gif frame 0 (sha256 93adde9b...1bd495, re-hashed 2026-12-01) shows a
+bare oval recess elongated along the rail with one central bridge spanning the recess SHORT axis
+(transverse, openings either side along the rail). The reference bridge is therefore drawn along
+local u, wall to wall, and the C-jaws enter from +x with the slider stroking along x. That source
+shows the orientation; it does not establish it, or any dimension, on Nate's truck. Bridge section,
+height, jaw spacing and stroke remain assumptions until P-CAL-01b. The superseded along-rail
+capture (rev 11 / step 30a, commit 0bb4c681) is kept in git history as the alternative.
 Sources and dates: step27/research/PORT_MECHANISM_SOURCES.md and STEP30_MOUNTING.md.
 
 NOTHING about the port interior or the Rivian foot is published. Every dimension below that touches
@@ -24,14 +31,15 @@ top. Parts of one station (inboard to outboard):
     PLF_BODY_6061            machined foot: head (in a notch of the base rail), stem (through the
                              foot pocket and into the port recess), seat flange (z 0..4, bears on
                              the rail cap and is the pad's compression STOP), two hinge ears.
-    PLF_HOOK_SLIDER_17_4PH   two open-sided C-jaws in a cross-slot: upper and lower lips wrap
-                             around the reference bridge; retraction opens the capture throat.
+    PLF_HOOK_SLIDER_17_4PH   two open-sided C-jaws in a cross-slot, throats facing -x: upper and
+                             lower lips wrap the transverse reference bridge; retraction along +x
+                             (along the rail) opens the capture throat.
                              Kinematic law only: dwell closed .. stage1, then release. The cam
                              linkage and preload remain OPEN, not secretly claimed engineered.
     PLF_HINGE_PIN, PLF_DETENT_PLUNGER (2 dimples: closed / stage 1), PLF_TUNE_SCREW (closed
     stop = latch tuning), PLF_RAIL_SCREW x2 + PLF_SHIM x2 (shop fit-up of the base rail to the body).
 
-Load path at stage 2 (closed), all metal: port pin -> hook tooth -> slider bar -> slot floor ->
+Load path at stage 2 (closed), all metal: port bridge -> jaw lower lip -> slider -> slot floor ->
 body -> 2 x M6 (in shear, 1 mm shim-able) -> 6061 base rail strip -> bond line -> carbon foot. The
 EPDM pad (33 % compressed) is NOT in the clamp path: the seat flange, not the pad, sets the height.
 
@@ -70,7 +78,7 @@ HEAD_UNDER_GAP = MT["head_z0"] - FOOT_TOP
 # paddle states (deg). Stage 1 = "caught / halfway": hooks under the pins, lock face reachable.
 STAGE1_DEG = 68.0
 OPEN_DEG = 82.0
-# cam law: paddle angle -> slider retraction along u (mm, 0 = fully advanced = clamped). Dwell
+# cam law: paddle angle -> slider retraction along +x (mm, 0 = fully advanced = clamped). Dwell
 # from closed to stage 1 (hooks stay under the pins), then the hooks retract by the full travel
 # between stage 1 and open. PROVISIONAL: the drive link is not drawn.
 CAM_LAW = ((0.0, 0.0), (STAGE1_DEG, 0.45), (OPEN_DEG, MT["slider_travel"]))
@@ -78,7 +86,7 @@ SWEEP_DEG = tuple(float(a) for a in range(0, 81, 5)) + (STAGE1_DEG, OPEN_DEG)
 
 
 def cam_retract(theta: float) -> float:
-    """Slider retraction (mm, along -u) at paddle angle theta (deg), piecewise linear."""
+    """Slider retraction (mm, along +x) at paddle angle theta (deg), piecewise linear."""
     pts = CAM_LAW
     if theta <= pts[0][0]:
         return pts[0][1]
@@ -129,7 +137,14 @@ def _vslot_u(x, z, d, dz, u0, u1):
 
 # ---------------------------------------------------------------- the port (REFERENCE, PROVISIONAL)
 PORT_X, PORT_U, PORT_R, PORT_DEPTH = MT["port_x"], MT["port_u"], MT["port_r"], MT["port_depth"]
-PIN_XS = (-MT["pin_pitch"] / 2, MT["pin_pitch"] / 2)
+BRIDGE_X, BRIDGE_R = MT["bridge_x"], MT["pin_d"] / 2
+# two jaws side by side across the rail (u), centred on jaw_u; each tooth_w wide
+JAW_US = (MT["jaw_u"] - MT["jaw_pitch"] / 2, MT["jaw_u"] + MT["jaw_pitch"] / 2)
+JAW_TIP_X = BRIDGE_X - MT["tooth_tip_past"]                  # lips end this far past the bridge centre
+JAW_WEB_X0 = BRIDGE_X + BRIDGE_R + 0.5                         # web inner face (0.5 mm behind the bridge)
+JAW_WEB_X1 = JAW_WEB_X0 + MT["web_t"]
+JAW_TOP_Z = MT["pin_z"] + BRIDGE_R + 3.0
+JAW_LEVER = JAW_WEB_X0 - BRIDGE_X                              # web root to the bridge contact line
 
 
 def port_recess_local():
@@ -138,14 +153,14 @@ def port_recess_local():
 
 
 def port_pins_local():
-    """One continuous provisional bridge with two jaw bearing zones.
+    """One continuous provisional TRANSVERSE bridge (axis // u) with two jaw bearing zones.
 
-    Weistec installation imagery and TWRAPS wall surrogate show a bridge/bar,
-    not two isolated studs. Its axis and ALL mating dimensions are provisional.
+    Weistec installation imagery and TWRAPS wall surrogate show a bridge/bar, not two isolated
+    studs; Weistec frame 0 shows it spanning the recess short axis, so it is drawn wall to wall
+    across u at x = bridge_x. Section, height and ALL mating dimensions are provisional.
     The historical function name is retained for callers; no OEM geometry claim.
     """
-    half = (MT["pin_pitch"] + MT["pin_len"]) / 2
-    bridge = _cyl_x(MT["pin_u"], MT["pin_z"], MT["pin_d"], -half, half)
+    bridge = _cyl_u(BRIDGE_X, MT["pin_z"], MT["pin_d"], -PORT_U / 2, PORT_U / 2)
     bridge.label = "PORT_REF_BRIDGE_PROVISIONAL"
     return [bridge]
 
@@ -178,11 +193,10 @@ def body_local():
     # hook slider cross-slot and the two vertical pin channels (the stem drops past the pins)
     b -= _box(-MT["slot_x"] / 2, MT["slot_x"] / 2, MT["stem_u0"] - 1, MT["stem_u1"] + 1,
               MT["slot_z0"], MT["pin_z"] + MT["pin_d"] / 2 + 3.0)
-    # Continuous bridge needs a continuous downward-open entry channel; two
-    # disconnected pin slots would obstruct lowering the foot onto that bar.
-    bridge_half = (MT["pin_pitch"] + MT["pin_len"]) / 2
-    b -= _box(-bridge_half - 0.5, bridge_half + 0.5, MT["chan_u0"], MT["chan_u1"],
-              sb - 1, MT["chan_top"])
+    # The transverse bridge needs a downward-open entry channel straight across the stem (along u),
+    # chan_w wide along the rail, so the foot can be lowered onto the bar.
+    b -= _box(BRIDGE_X - MT["chan_w"] / 2, BRIDGE_X + MT["chan_w"] / 2, MT["stem_u0"] - 1,
+              MT["stem_u1"] + 1, sb - 1, MT["chan_top"])
     # lock bore (axis // u from the inboard face) and the cam pocket behind it
     u0 = MT["head_u0"]
     b -= _cyl_u(0.0, MT["lock_z"], MT["lock_bore"], u0 - 1, u0 + MT["lock_len"] + 0.3)
@@ -242,29 +256,27 @@ def paddle_local(theta=0.0):
 
 
 def slider_closed_local():
-    """Two C-jaws wrap the provisional bridge, driven by the existing slider.
+    """Two C-jaws wrap the provisional transverse bridge from +x, driven by the slider.
 
-    Step30 replaces flat teeth with explicit open-sided wrap geometry. The lower
-    lip retains the original tangent bearing face; an upper lip and inboard web
-    prevent the old flat-tooth depiction being mistaken for a threaded adapter.
+    Each jaw has a lower lip tangent to the bridge underside, a web 0.5 mm behind it and an upper
+    lip 0.5 mm above it; the throat opens toward -x. A cross bar joins the two webs so the slider is
+    one part. Retraction along +x (slider_travel) pulls both lips clear of the bridge.
     All dimensions remain design assumptions, NOT a reverse-engineered OEM foot.
     """
-    s = _box(-MT["bar_x"] / 2, MT["bar_x"] / 2, MT["bar_u0"], MT["bar_u1"], MT["bar_z0"], MT["bar_z1"])
-    for px in PIN_XS:
-        x0, x1 = px - MT["tooth_w"] / 2, px + MT["tooth_w"] / 2
-        jaw = _box(x0, x1, MT["bar_u0"], MT["tooth_tip"], MT["bar_z0"], MT["pin_z"] + MT["pin_d"] / 2 + 3.0)
-        # Flat-sided throat open toward +u; 0.5 mm upper clearance, bottom
-        # tangent to the reference bridge. Retraction lets the pin leave the mouth.
-        jaw -= _box(x0 - 1, x1 + 1, MT["pin_u"] - MT["pin_d"] / 2 - 0.5,
-                    MT["tooth_tip"] + 1, MT["pin_z"] - MT["pin_d"] / 2,
-                    MT["pin_z"] + MT["pin_d"] / 2 + 0.5)
+    us = [(u - MT["tooth_w"] / 2, u + MT["tooth_w"] / 2) for u in JAW_US]
+    s = _box(JAW_WEB_X0, JAW_WEB_X1, us[0][0], us[-1][1], MT["bar_z0"], MT["bar_z1"])
+    for u0, u1 in us:
+        jaw = _box(JAW_TIP_X, JAW_WEB_X1, u0, u1, MT["bar_z0"], JAW_TOP_Z)
+        # Flat-sided throat open toward -x; 0.5 mm upper clearance, bottom tangent to the bridge.
+        jaw -= _box(JAW_TIP_X - 1, JAW_WEB_X0, u0 - 1, u1 + 1, MT["pin_z"] - BRIDGE_R,
+                    MT["pin_z"] + BRIDGE_R + 0.5)
         s += jaw
     s.label = "PLF_HOOK_SLIDER_17_4PH"
     return s
 
 
 def slider_local(theta=0.0):
-    s = Pos(0, -cam_retract(theta), 0) * slider_closed_local()
+    s = Pos(cam_retract(theta), 0, 0) * slider_closed_local()
     s.label = "PLF_HOOK_SLIDER_17_4PH"
     return s
 
@@ -483,10 +495,11 @@ def plf_kinematics() -> dict:
         uvec = (loc * Location((0, 1, 0))).position - loc.position
         sts.append({"station": [x, y], "hinge_point": [round(c, 3) for c in o.position],
                     "hinge_axis": [round(c, 4) for c in axis], "outboard": [round(c, 4) for c in uvec],
-                    "slider_axis": [round(c, 4) for c in uvec]})
+                    "slider_axis": [round(c, 4) for c in axis]})
     return {
         "note": "PROVISIONAL (P-CAL-01b). + angle swings the paddle top INBOARD about the hinge axis "
-                "(right-hand rule about hinge_axis); slider retracts along -outboard by cam_law_mm.",
+                "(right-hand rule about hinge_axis); slider retracts along +slider_axis (along the rail, "
+                "away from the transverse bridge) by cam_law_mm.",
         "states_deg": states, "paddle_sweep_deg": list(SWEEP_DEG),
         "cam_law_deg_to_retract_mm": [list(p) for p in CAM_LAW],
         "slider_retract_mm_by_state": {k: round(cam_retract(v), 3) for k, v in states.items()},
@@ -509,7 +522,8 @@ def stack_report() -> dict:
         "rail_strip_t_min": BR["y_out"] - (max(abs(y) for _, y in stations()) + NOTCH_WALL_U),
         "screw_engagement": (MT["head_u0"] + MT["rail_cbore_depth"] + MT["rail_screw_len"]) - NOTCH_WALL_U,
         "screw_grip": NOTCH_WALL_U - (MT["head_u0"] + MT["rail_cbore_depth"]),
-        "tooth_tip_past_pin_centre": MT["tooth_tip"] - MT["pin_u"],
+        "tooth_tip_past_pin_centre": BRIDGE_X - JAW_TIP_X,
+        "bridge_axis": "u_across_rail",
         "slider_travel": MT["slider_travel"],
     }
 

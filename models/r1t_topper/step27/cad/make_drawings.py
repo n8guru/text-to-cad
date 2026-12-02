@@ -216,8 +216,8 @@ def main():
                                            f'top z {MT["flange_t"]:.2f} +0/-0.05, underside z 0 (bears on the rail cap)'),
             ("head (in the rail notch)", f'{MT["head_x"]:.0f} x {MT["head_u1"] - MT["head_u0"]:.0f}, z {MT["head_z0"]:.1f} .. {MT["head_top"]:.1f}'),
             ("hook slider cross-slot", f'{MT["slot_x"]:.0f} wide, z {MT["slot_z0"]:.1f} .. {MT["pin_z"] + MT["pin_d"]/2 + 3:.1f}; PROVISIONAL'),
-            ("continuous bridge entry", f'{MT["pin_pitch"] + MT["pin_len"] + 1:.0f} wide, u {MT["chan_u0"]:.0f} .. {MT["chan_u1"]:.0f}; '
-                                  f'open at stem bottom; source-informed topology, not measured OEM fit'),
+            ("transverse bridge entry", f'{MT["chan_w"]:.0f} wide along x at x {MT["bridge_x"]:.0f}, straight across the stem (u), '
+                                  f'z stem bottom .. {MT["chan_top"]:.0f}; source-observed bridge axis, not measured OEM fit'),
             ("hinge ears (2) + pin bore", f'x {MT["ear_x0"]:.1f} .. {MT["ear_x1"]:.0f}, bore 5.0 H7 coaxial 0.03 at '
                                           f'u {MT["hinge_u"]:.1f}, z {MT["hinge_z"]:.1f}'),
             ("lock bore", f'{MT["lock_bore"]:.1f} H11 x {MT["lock_len"]:.1f} deep from the inboard face, axis // u, z {MT["lock_z"]:.0f}; '
@@ -244,11 +244,11 @@ def main():
             ("paddle detent dimples", f'2 x sphere R2.3 +/-0.05 at {MT["detent_r"]:.1f} from the axis, at {mounts.DIMPLE_DEG[0]:.0f} / '
                                        f'{mounts.DIMPLE_DEG[1]:.0f} deg (closed / stage 1, {mounts.STAGE1_DEG:.0f} deg apart)'),
             ("paddle states", f'closed 0, stage 1 {mounts.STAGE1_DEG:.0f}, open {mounts.OPEN_DEG:.0f} deg (inboard)'),
-            ("hook slider", f'bar {MT["bar_x"]:.0f} x {MT["bar_u1"] - MT["bar_u0"]:.0f} x {MT["bar_z1"] - MT["bar_z0"]:.1f}; 2 C-jaws '
-                            f'{MT["tooth_w"]:.0f} wide at x +/-{MT["pin_pitch"] / 2:.1f}, z {MT["bar_z0"]:.1f} .. {MT["pin_z"] + MT["pin_d"]/2 + 3:.1f}; '
-                            f'tip u=+{MT["tooth_tip"]:.0f}; all interface dimensions PROVISIONAL'),
-            ("  capture", "lower lip tangent to bridge underside; upper lip + web wrap bridge; see SEC-30-001"),
-            ("  travel", f'{MT["slider_travel"]:.1f} along u: dwell closed -> stage 1 (0.45), retract by stage 1 -> open'),
+            ("hook slider", f'2 C-jaws {MT["tooth_w"]:.0f} wide at u {mounts.JAW_US[0]:.1f} / {mounts.JAW_US[1]:.1f}, web x '
+                            f'{mounts.JAW_WEB_X0:.1f} .. {mounts.JAW_WEB_X1:.1f}, z {MT["bar_z0"]:.1f} .. {mounts.JAW_TOP_Z:.1f}; '
+                            f'tip x={mounts.JAW_TIP_X:+.0f}; cross bar z {MT["bar_z0"]:.1f} .. {MT["bar_z1"]:.0f}; all interface dimensions PROVISIONAL'),
+            ("  capture", "throat faces -x; lower lip tangent to the TRANSVERSE bridge underside; upper lip + web wrap it; see SEC-30-001"),
+            ("  travel", f'{MT["slider_travel"]:.1f} along x (along the rail): dwell closed -> stage 1 (0.45), retract by stage 1 -> open'),
             ("shim", "316, 1.0 +/-0.02, 42 x 14, two obround 6.6 x 12.6; kit 0.5 / 1.0 for a 0 - 4 mm pack"),
             ("finish", "paddle black anodise Type II; slider + shim passivate ASTM A967")],
         ["Slider 17-4 PH H1025, wire-EDM + ground, sliding fit 0.2 in the slot (DWG-27-012).",

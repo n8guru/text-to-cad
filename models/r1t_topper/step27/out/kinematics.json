@@ -424,7 +424,7 @@
   ]
  },
  "port_latch": {
-  "note": "PROVISIONAL (P-CAL-01b). + angle swings the paddle top INBOARD about the hinge axis (right-hand rule about hinge_axis); slider retracts along -outboard by cam_law_mm.",
+  "note": "PROVISIONAL (P-CAL-01b). + angle swings the paddle top INBOARD about the hinge axis (right-hand rule about hinge_axis); slider retracts along +slider_axis (along the rail, away from the transverse bridge) by cam_law_mm.",
   "states_deg": {
    "closed": 0.0,
    "stage1_caught": 68.0,
@@ -501,8 +501,8 @@
      0.0
     ],
     "slider_axis": [
-     0.0,
      1.0,
+     0.0,
      0.0
     ]
    },
@@ -527,8 +527,8 @@
      0.0
     ],
     "slider_axis": [
-     0.0,
      -1.0,
+     0.0,
      0.0
     ]
    },
@@ -553,8 +553,8 @@
      0.0
     ],
     "slider_axis": [
-     0.0,
      1.0,
+     0.0,
      0.0
     ]
    },
@@ -579,8 +579,8 @@
      0.0
     ],
     "slider_axis": [
-     0.0,
      -1.0,
+     0.0,
      0.0
     ]
    }
