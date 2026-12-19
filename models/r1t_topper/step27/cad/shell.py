@@ -235,7 +235,7 @@ def _camera_tab_cut():
         tab["w"], h, tab["r"])
     d = Vector(-1.0, 0.0, tab["rake"])
     span = 40.0 + w                                   # from 20 mm inside to 20 mm outside
-    return Pos(*(d.normalized() * -20.0 * d.length).to_tuple()) * extrude(
+    return Pos(*tuple(d.normalized() * -20.0 * d.length)) * extrude(
         sk, amount=span * d.length, dir=d)
 
 
@@ -259,7 +259,7 @@ def _raked_cut(spec):
         spec["w"], h, spec["r"])
     d = Vector(-1.0, 0.0, spec["rake"])
     span = 40.0 + w
-    return Pos(*(d.normalized() * -20.0 * d.length).to_tuple()) * extrude(
+    return Pos(*tuple(d.normalized() * -20.0 * d.length)) * extrude(
         sk, amount=span * d.length, dir=d)
 
 
