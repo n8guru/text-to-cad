@@ -66,7 +66,7 @@
         }
       ],
       "step": "STEP30_MOUNT_CLOSED_PROVISIONAL.step",
-      "step_sha256": "f9a90c509853b90439525394508f6fd934263b20d0aeb2e397c3b2c4fdfe549d"
+      "step_sha256": "1cf4b758b595d050c93f28acb482f76cb560492e1789bc4510fefe27c2e0c7cd"
     },
     "caught": {
       "angle_deg": 68.0,
@@ -133,7 +133,7 @@
         }
       ],
       "step": "STEP30_MOUNT_CAUGHT_PROVISIONAL.step",
-      "step_sha256": "3b796c0b16066f9b9e7a603106833c71744e6fb1860a2f515cc6529b159565e6"
+      "step_sha256": "a1e9b02a23cf43d07de056c72e919310e2d6cc1020f08007df36c4fb19507ab9"
     },
     "released": {
       "angle_deg": 82.0,
@@ -200,7 +200,7 @@
         }
       ],
       "step": "STEP30_MOUNT_RELEASED_PROVISIONAL.step",
-      "step_sha256": "0b263cdfda37dc124180b93814b1a22247785e754e35a926df88be47c46b0526"
+      "step_sha256": "b5cf54a222b035a6016be0c783afcf48ac69f9b13f52befadaf36d668434ae27"
     }
   },
   "sources": {

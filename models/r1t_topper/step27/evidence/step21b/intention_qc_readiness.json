@@ -1,0 +1,259 @@
+{
+ "producer": "claude-sonnet-5-5 (task 174700)",
+ "intention_qc": [
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "340ac69b9816ba4f3476b4e67c31eb8380a99e2c62b9f20515d4f2e725039892",
+   "subject_name": "01_topper_on_r1t_rear3q.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:46:36.013853+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "01-1",
+      "text": "A pickup truck is shown from the rear three-quarter with a hard topper shell fitted over its bed behind the cab."
+     },
+     {
+      "id": "01-2",
+      "text": "The rear of the topper shows one closed hatch with a single large glazed area and a red light bar across its upper part."
+     },
+     {
+      "id": "01-3",
+      "text": "The topper side wall shows two window openings, one of them filled with a louvred grille."
+     }
+    ],
+    "sha256": "394e5af2c393d05824ac6af302b132b5ab5df93832c25c2ad6f468874f1e7078"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "01-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"Rear three-quarter pickup with hard gray topper shell fitted over bed behind cab visible\"}"
+    },
+    {
+     "id": "01-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"Rear of topper shows closed hatch with single large glass area and red bar across upper part\"}"
+    },
+    {
+     "id": "01-3",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"topper side wall shows two windows, rear one filled with white louvred grille\"}"
+    }
+   ]
+  },
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "04145e185aa71b43f5e9f1008366e3fa9d9c46fc72653fdc02639c1e55f7ded3",
+   "subject_name": "02_topper_on_r1t_side.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:47:35.342410+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "02-1",
+      "text": "A pickup truck is shown in side profile with a topper shell covering the bed behind the cab."
+     },
+     {
+      "id": "02-2",
+      "text": "The topper side wall shows two window openings, one with a louvred grille and one with a glass pane."
+     },
+     {
+      "id": "02-3",
+      "text": "The topper roofline sits lower than the truck cab roof."
+     }
+    ],
+    "sha256": "b082e916636e48e453b6cb00f4892f5da5e7d214172a8aa4c8bf5165af70d173"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "02-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"side-profile pickup visible with enclosed topper shell covering bed behind cab\"}"
+    },
+    {
+     "id": "02-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"topper side wall shows two openings, left with white louvred grille and right with solid grey glass pane\"}"
+    },
+    {
+     "id": "02-3",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"topper roof top edge sits visibly below the higher truck cab roofline\"}"
+    }
+   ]
+  },
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "fe8a1aabd2c0114d4b78b5bdaf34df58120bf59aa66496412e52115a0a86ef19",
+   "subject_name": "03_closed_rear_hatch_chmsl.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:48:17.281769+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "03-1",
+      "text": "The rear of a pickup truck is shown straight-on with a topper whose rear hatch is closed."
+     },
+     {
+      "id": "03-2",
+      "text": "The topper hatch has one large glazed window and a red light bar across the top of it."
+     },
+     {
+      "id": "03-3",
+      "text": "The topper hatch has no fixed horizontal crossbar across the lower opening."
+     }
+    ],
+    "sha256": "6be23dbacfa77b995486ad2332f0c69121251d314b5f7a21022d559c7d7ec758"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "03-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"Straight-on rear of pickup with closed topper hatch/glass, brake light, and RIVIAN tailgate visible\"}"
+    },
+    {
+     "id": "03-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"Rear topper shows one large blue-glazed window with red light bar centered across its top edge\"}"
+    },
+    {
+     "id": "03-3",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"hatch glass lower edge meets tailgate with only a thin seam and no fixed crossbar\"}"
+    }
+   ]
+  },
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "2ec4de305e140f485f8ebb0116af10d0c8f28120e3ef8467a12b991b843904cb",
+   "subject_name": "04_hatch_raised_tailgate_down_access.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:49:05.247688+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "04-1",
+      "text": "A pickup truck with a topper is shown from the rear three-quarter with the topper rear hatch raised open."
+     },
+     {
+      "id": "04-2",
+      "text": "The truck tailgate is folded down below the open hatch."
+     },
+     {
+      "id": "04-3",
+      "text": "A box-shaped cargo item is visible in the bed through the open hatch."
+     }
+    ],
+    "sha256": "69a07bcd59b9e505e5e1993be109df2a97d0c9e16be30eefd67d1f12439d0e2b"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "04-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"rear three-quarter pickup with bed topper and raised open rear hatch visible\"}"
+    },
+    {
+     "id": "04-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"flat tailgate panel folded down below open rear hatch with box resting on it\"}"
+    },
+    {
+     "id": "04-3",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"beige box-shaped cargo item visible in rear bed through open hatch\"}"
+    }
+   ]
+  },
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "db141b4fff1e49cfe9425535fa3abb1ff67556c9b35a6d72d2c1cbab4519f424",
+   "subject_name": "05_mount_capture_closed_cutaway.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:49:52.844575+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "05-1",
+      "text": "A cutaway of an orange block-shaped latch jaw is shown."
+     },
+     {
+      "id": "05-2",
+      "text": "A cylindrical bar is shown passing through a slot in the orange block."
+     }
+    ],
+    "sha256": "1713e7dd01b592bc32c040928b4afa447e4c6c71e0be60d1b72ba2c7920d57be"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "05-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"orange block-shaped jaw with central cutaway visible\"}"
+    },
+    {
+     "id": "05-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"purple cylindrical bar visible passing through slot in orange block\"}"
+    }
+   ]
+  },
+  {
+   "schema": "forage.intention-qc/v1",
+   "subject_sha256": "373192294c2ba8c6abf08e099a354dec9cee5016d174faa4914c7c9a6ce39de6",
+   "subject_name": "06_mount_released_cutaway.png",
+   "media_kind": "image",
+   "producer": "claude-sonnet-5-5 (task 174700)",
+   "runner": "tools/qc_gate/run_gate.py",
+   "judged_at": "2026-12-19T12:50:23.073973+00:00",
+   "checklist": {
+    "ref": "n8guru/text-to-cad agents/forge/r1t-topper-step44@a2cac0099c models/r1t_topper/step27/STEP44_INDEPENDENT_REVIEW.md \u00a72+\u00a74 (Nate-card hand-off list)",
+    "items": [
+     {
+      "id": "06-1",
+      "text": "A cutaway of an orange block-shaped latch jaw is shown."
+     },
+     {
+      "id": "06-2",
+      "text": "A cylindrical bar is shown lying in or beside a slot in the orange block."
+     }
+    ],
+    "sha256": "b255e508c33ec14579d91d4e84339c1013c3d2afcfed8a3d67fccb80ac28c06f"
+   },
+   "judge": {
+    "model": "muse/muse-spark-1.3-contributor",
+    "provider": "forage-router"
+   },
+   "results": [
+    {
+     "id": "06-1",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"orange block-shaped jaw with cutaway notch holding a cylinder is visible\"}"
+    },
+    {
+     "id": "06-2",
+     "raw": "{\"verdict\": \"pass\", \"evidence\": \"purple-pink cylinder lies in slot of orange block with left end protruding\"}"
+    }
+   ]
+  }
+ ]
+}

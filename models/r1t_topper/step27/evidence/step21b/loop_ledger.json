@@ -1,0 +1,127 @@
+{
+  "run": "r1t-task174700",
+  "run_dir": "~/evidence/blender-loop/r1t-task174700",
+  "created": "2026-12-19T12:30:12Z",
+  "intent": "Step 21b sign-off stills: exact-CAD renders of the integrated final pin (30a seal repair + step-42 transverse bridge + step-31 camera provision + step-32c/45 reference truck) on Nate's Onshape R1T reference",
+  "steps": [
+    {
+      "step": "S0_truck_nate",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S0_truck_nate_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S0_truck_nate_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S0_truck_nate_front.png"
+      },
+      "scores": {
+        "rail_cap_z_m": -0.00020390748977661133,
+        "bed_floor_z_m": -0.47315287590026855,
+        "clear_opening_at_tailgate_m": 1.3006122708320618,
+        "length_m": 5.601499080657959,
+        "width_m": 2.2683275938034058,
+        "height_above_ground_m": 1.9269769191741943,
+        "rail_above_ground_m": 1.3362356424331665,
+        "tailgate_rear_x_m": 1.5884971618652344,
+        "front_x_m": -4.013001918792725,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S3_topper",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S3_topper_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S3_topper_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S3_topper_front.png"
+      },
+      "scores": {
+        "imported_parts": 218,
+        "roof_step_mm": -128.6415159702301,
+        "cab_gap_mm": 0.00582917346036993,
+        "base_gap_max_mm": -0.29104482382535934,
+        "base_gap_min_mm": -0.29104482382535934,
+        "base_samples": 1,
+        "base_pad_expected_mm": 4.0,
+        "base_pad_error_mm": 4.291044823825359,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S4_closed_rear",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S4_closed_rear_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S4_closed_rear_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S4_closed_rear_front.png"
+      },
+      "scores": {
+        "mean_linear_luminance_S4_closed_rear_closed_rear.png": 0.8168943152428864,
+        "mean_linear_luminance_S4_closed_rear_closed_rear3q.png": 0.8623422193730401,
+        "cad_mesh_count": 218,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S5_rear_access",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S5_rear_access_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S5_rear_access_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S5_rear_access_front.png"
+      },
+      "scores": {
+        "imported_parts": 218,
+        "lowest_open_leaf_point_mm": 316.82804226875305,
+        "cargo_top_above_rail_mm": 134.99999999999994,
+        "bed_to_gate_path_rays_clear": 17,
+        "bed_to_gate_path_rays_total": 33,
+        "gate_probes_total": 240,
+        "gate_probes_bad": 84,
+        "gate_mesh_penetrations": 1,
+        "gate_underside_clearance_mm": -381.9037765264511,
+        "bed_floor_below_rail_mm": 465.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S1_mount_closed",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S1_mount_closed_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S1_mount_closed_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S1_mount_closed_front.png"
+      },
+      "scores": {
+        "imported_mount_parts": 12,
+        "bridge_reference_count": 1,
+        "bridge_span_mm": 7.998228073120117,
+        "jaw_vertices": 36,
+        "release_state": 0.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    },
+    {
+      "step": "S2_mount_released",
+      "stills": {
+        "side": "~/evidence/blender-loop/r1t-task174700/stills/S2_mount_released_side.png",
+        "overhead": "~/evidence/blender-loop/r1t-task174700/stills/S2_mount_released_overhead.png",
+        "front": "~/evidence/blender-loop/r1t-task174700/stills/S2_mount_released_front.png"
+      },
+      "scores": {
+        "imported_mount_parts": 12,
+        "bridge_reference_count": 1,
+        "bridge_span_mm": 7.998228073120117,
+        "jaw_vertices": 36,
+        "release_state": 1.0,
+        "kind": "r1t_cad"
+      },
+      "blend": "~/evidence/blender-loop/r1t-task174700/scene.blend",
+      "arms": []
+    }
+  ],
+  "last_step": "S2_mount_released"
+}

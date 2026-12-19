@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_01_topper_on_r1t_rear3q.png",
+      "alt": "01_topper_on_r1t_rear3q",
+      "caption": "01_topper_on_r1t_rear3q.png"
+    },
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_02_topper_on_r1t_side.png",
+      "alt": "02_topper_on_r1t_side",
+      "caption": "02_topper_on_r1t_side.png"
+    },
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_03_closed_rear_hatch_chmsl.png",
+      "alt": "03_closed_rear_hatch_chmsl",
+      "caption": "03_closed_rear_hatch_chmsl.png"
+    },
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_04_hatch_raised_tailgate_down_access.png",
+      "alt": "04_hatch_raised_tailgate_down_access",
+      "caption": "04_hatch_raised_tailgate_down_access.png"
+    },
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_05_mount_capture_closed_cutaway.png",
+      "alt": "05_mount_capture_closed_cutaway",
+      "caption": "05_mount_capture_closed_cutaway.png"
+    },
+    {
+      "url": "https://forage.ink/static/uploads/r1t21b_06_mount_released_cutaway.png",
+      "alt": "06_mount_released_cutaway",
+      "caption": "06_mount_released_cutaway.png"
+    }
+  ],
+  "videos": [],
+  "files": [],
+  "gallery_urls": [
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/01_topper_on_r1t_rear3q.png",
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/02_topper_on_r1t_side.png",
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/03_closed_rear_hatch_chmsl.png",
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/04_hatch_raised_tailgate_down_access.png",
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/05_mount_capture_closed_cutaway.png",
+    "http://forge.tail2b8e3e.ts.net:8095/api/ref/06_mount_released_cutaway.png"
+  ],
+  "gallery_home": "http://forge.tail2b8e3e.ts.net:8095/",
+  "count": 6
+}
