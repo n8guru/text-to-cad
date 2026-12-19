@@ -1,7 +1,7 @@
 {
- "mass_kg": 88.23,
+ "mass_kg": 88.25,
  "cg_mm": [
-  699.3,
+  699.7,
   0.7,
   206.4
  ],
@@ -14,10 +14,10 @@
     -3.0
    ],
    "aero_lift_N": 0.0,
-   "port_compression_N": 697.4,
+   "port_compression_N": 697.0,
    "port_tension_N": 0.0,
    "port_shear_N": 0.0,
-   "port_resultant_N": 697.4,
+   "port_resultant_N": 697.0,
    "limit_class": "limit"
   },
   {
@@ -29,9 +29,9 @@
    ],
    "aero_lift_N": 600.0,
    "port_compression_N": 0.0,
-   "port_tension_N": 382.5,
+   "port_tension_N": 382.3,
    "port_shear_N": 0.0,
-   "port_resultant_N": 382.5,
+   "port_resultant_N": 382.3,
    "limit_class": "limit"
   },
   {
@@ -42,10 +42,10 @@
     -1.0
    ],
    "aero_lift_N": 0.0,
-   "port_compression_N": 337.9,
+   "port_compression_N": 337.8,
    "port_tension_N": 0.0,
-   "port_shear_N": 216.3,
-   "port_resultant_N": 401.2,
+   "port_shear_N": 216.4,
+   "port_resultant_N": 401.1,
    "limit_class": "limit"
   },
   {
@@ -56,10 +56,10 @@
     -1.0
    ],
    "aero_lift_N": 0.0,
-   "port_compression_N": 295.3,
+   "port_compression_N": 295.2,
    "port_tension_N": 0.0,
-   "port_shear_N": 216.3,
-   "port_resultant_N": 366.1,
+   "port_shear_N": 216.4,
+   "port_resultant_N": 366.0,
    "limit_class": "limit"
   },
   {
@@ -70,10 +70,10 @@
     -2.0
    ],
    "aero_lift_N": 0.0,
-   "port_compression_N": 561.6,
+   "port_compression_N": 561.4,
    "port_tension_N": 0.0,
    "port_shear_N": 186.1,
-   "port_resultant_N": 591.7,
+   "port_resultant_N": 591.4,
    "limit_class": "limit"
   },
   {
@@ -84,10 +84,10 @@
     -1.0
    ],
    "aero_lift_N": 0.0,
-   "port_compression_N": 1286.5,
-   "port_tension_N": 853.8,
-   "port_shear_N": 2163.1,
-   "port_resultant_N": 2516.7,
+   "port_compression_N": 1286.7,
+   "port_tension_N": 854.0,
+   "port_shear_N": 2163.5,
+   "port_resultant_N": 2517.3,
    "limit_class": "ultimate"
   }
  ],
