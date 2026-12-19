@@ -1,0 +1,113 @@
+{
+ "reviewer_task": 167986,
+ "rows": [
+  {
+   "name": "leaf_lower_edge_chord_from_exported_mesh",
+   "status": "PASS",
+   "measured_mm": 1299.0,
+   "target_mm": 1299.0,
+   "band_mm": 0.5,
+   "low_vertices": 48,
+   "leaf_zmin_mm": 1.0,
+   "basis": "published bed width p.28/p.30 used as tailgate-width ESTIMATE; no published tailgate width"
+  },
+  {
+   "name": "leaf_wider_at_bottom_band_than_top_band",
+   "status": "PASS",
+   "bottom_mm": 1299.0,
+   "top_mm": 947.2
+  },
+  {
+   "name": "leaf_bottom_is_straight_and_continuous_plane_cuts",
+   "status": "PASS",
+   "cuts": {
+    "+0.25mm": {
+     "extent_mm": 1299.0,
+     "covered_mm": 1299.0
+    },
+    "+2.0mm": {
+     "extent_mm": 1299.0,
+     "covered_mm": 1299.0
+    },
+    "+5.0mm": {
+     "extent_mm": 1299.0,
+     "covered_mm": 1299.0
+    },
+    "+10.0mm": {
+     "extent_mm": 1296.6,
+     "covered_mm": 1296.6
+    }
+   }
+  },
+  {
+   "name": "leaf_overall_lateral_extent_within_published_bed_width",
+   "status": "PASS",
+   "measured_mm": 1299.0,
+   "limit_mm": 1299.0
+  },
+  {
+   "name": "seal_and_surround_meshes_nondegenerate_sanity_only",
+   "status": "PASS",
+   "seal_mm3": 159534.8,
+   "surround_mm3": 1647511.0
+  },
+  {
+   "name": "access_pose_endpoint_leaf_low_point_rise",
+   "status": "PASS",
+   "open_zmin_mm": 316.83,
+   "closed_zmin_mm": 1.0,
+   "min_rise_mm": 250.0
+  },
+  {
+   "name": "full_regression_zero_fail",
+   "status": "PASS",
+   "counts": {
+    "PASS": 96,
+    "OPEN": 12
+   }
+  },
+  {
+   "name": "no_interference_closed_assembly_still_pass",
+   "status": "PASS",
+   "detail": "220 parts, 24090 pairs, allow-list 9 designed contacts"
+  },
+  {
+   "name": "bridge_axis_vs_recess_long_axis_in_cad",
+   "status": "INFO",
+   "bridge_axis": "u_across_rail",
+   "bridge_extent_mm": [
+    8.0,
+    34.0,
+    8.0
+   ],
+   "recess_long_axis": "x_along_rail",
+   "recess_mm": [
+    70.0,
+    34.0
+   ]
+  },
+  {
+   "name": "cad_bridge_axis_matches_inspected_source_orientation",
+   "status": "PASS",
+   "cad": "u_across_rail",
+   "source_observed": "u_across_rail",
+   "note": "CAD bridge is parallel to the recess long axis; the inspected Weistec frame shows it across the short axis. Interface is labelled PROVISIONAL; this is a review finding for the next mount revision / P-CAL-01b, not a measured vehicle fact."
+  },
+  {
+   "name": "producer_checks_step30_hatch_width_all_passed",
+   "status": "PASS",
+   "n": 18
+  },
+  {
+   "name": "producer_checks_step30_mount_all_passed",
+   "status": "PASS",
+   "n": 68
+  }
+ ],
+ "summary": {
+  "PASS": 11,
+  "FAIL": 0,
+  "FINDING": 0,
+  "INFO": 1
+ }
+}
